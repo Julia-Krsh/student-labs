@@ -1,0 +1,6 @@
+{
+  "cpu_percent": 28.8,
+  "ram_total_gb": 7.8,
+  "ram_used_gb": 7.0,
+  "ram_percent": 89.7
+}

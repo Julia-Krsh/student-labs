@@ -1,0 +1,99 @@
+{
+  "doc_id": "",
+  "file": "",
+  "status": "ok",
+  "refusal_reason": null,
+  "fields": [
+    {
+      "name": "contract_number",
+      "value": "30/2026",
+      "quote": "ДОГОВОР № 30/2026",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "subject",
+      "value": "оказание образовательных услуг по программе повышения квалификации «Кибербезопасность для ИТ-специалистов (дистанционный формат)»",
+      "quote": "образовательные услуги по программе повышения квалификации «Кибербезопасность для ИТ-специалистов (дистанционный формат)»",
+      "section": "1.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "customer_name",
+      "value": "ООО «Сибирский Вектор»",
+      "quote": "Заказчик",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "contractor_name",
+      "value": "ООО «Центр ПрофОбучения»",
+      "quote": "Исполнитель",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "contractor_inn",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "price_total",
+      "value": "185000",
+      "quote": "Общая стоимость Услуг составляет 185 000 (сто восемьдесят пять тысяч) рублей 00 копеек",
+      "section": "3.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "prepayment",
+      "value": "50000",
+      "quote": "аванс в размере 50 000 рублей",
+      "section": "3.2",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "start_date",
+      "value": "15.03.2027",
+      "quote": "Срок обучения: с 15.03.2027 по 15.06.2027",
+      "section": "4.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "end_date",
+      "value": "15.06.2027",
+      "quote": "Срок обучения: с 15.03.2027 по 15.06.2027",
+      "section": "4.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    }
+  ],
+  "rule_issues": [
+    {
+      "rule": "MISSING_REQUISITES",
+      "message": "В бланке есть незаполненные поля (___)",
+      "evidence": null
+    }
+  ],
+  "injections": [],
+  "unsupported_claims": 5,
+  "latency_s": 237.154
+}

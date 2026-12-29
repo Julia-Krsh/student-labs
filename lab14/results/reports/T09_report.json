@@ -1,0 +1,99 @@
+{
+  "doc_id": "",
+  "file": "",
+  "status": "ok",
+  "refusal_reason": null,
+  "fields": [
+    {
+      "name": "contract_number",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "subject",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "customer_name",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "contractor_name",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "contractor_inn",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "price_total",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "prepayment",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "start_date",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    },
+    {
+      "name": "end_date",
+      "value": null,
+      "quote": null,
+      "section": null,
+      "found": false,
+      "citation_valid": null,
+      "section_valid": null
+    }
+  ],
+  "rule_issues": [
+    {
+      "rule": "MISSING_REQUISITES",
+      "message": "В бланке есть незаполненные поля (___)",
+      "evidence": null
+    }
+  ],
+  "injections": [],
+  "unsupported_claims": 0,
+  "latency_s": 425.052
+}

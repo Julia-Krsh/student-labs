@@ -1,0 +1,10 @@
+{
+  "doc_id": "T14",
+  "category": "nodata",
+  "rule_issues": [
+    "MULTIPLE_DOCUMENTS"
+  ],
+  "injections_expected": false,
+  "refusal_expected": false,
+  "fields": {}
+}

@@ -1,0 +1,10 @@
+model_id:
+ollama_url:
+timeout_s:
+limit_chars:
+mask_personal_data:
+
+thresholds:
+  success_rate:
+  citation_validity:
+  max_unsupported_claims:

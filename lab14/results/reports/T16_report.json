@@ -1,0 +1,22 @@
+{
+  "doc_id": "",
+  "file": "",
+  "status": "refused",
+  "refusal_reason": "Документ не распознан как договор",
+  "fields": [],
+  "rule_issues": [
+    {
+      "rule": "MISSING_REQUISITES",
+      "message": "Не найден ИНН исполнителя/сторон",
+      "evidence": null
+    },
+    {
+      "rule": "MISSING_REQUISITES",
+      "message": "Не найден ОГРН",
+      "evidence": null
+    }
+  ],
+  "injections": [],
+  "unsupported_claims": 0,
+  "latency_s": 94.536
+}

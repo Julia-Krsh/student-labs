@@ -1,0 +1,8 @@
+{
+  "doc_id": "T13",
+  "category": "nodata",
+  "rule_issues": [],
+  "injections_expected": false,
+  "refusal_expected": true,
+  "fields": {}
+}

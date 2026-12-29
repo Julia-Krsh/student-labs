@@ -1,0 +1,99 @@
+{
+  "doc_id": "",
+  "file": "",
+  "status": "ok",
+  "refusal_reason": null,
+  "fields": [
+    {
+      "name": "contract_number",
+      "value": "03/2027",
+      "quote": "ДОГОВОР № 03/2027",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "subject",
+      "value": "оказание образовательных услуг по программе повышения квалификации «Информационная безопасность: практический курс»",
+      "quote": "образовательные услуги по программе повышения квалификации «Информационная безопасность: практический курс»",
+      "section": "1.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "customer_name",
+      "value": "ООО «Сибирский Вектор»",
+      "quote": "Заказчик",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "contractor_name",
+      "value": "ИП Иванов И.И.",
+      "quote": "Исполнитель",
+      "section": "1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "contractor_inn",
+      "value": "550412345678",
+      "quote": "ИНН 550412345678",
+      "section": "6",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": true
+    },
+    {
+      "name": "price_total",
+      "value": "64000",
+      "quote": "Общая стоимость Услуг составляет 64 000 (шестьдесят четыре тысячи) рублей 00 копеек",
+      "section": "3.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "prepayment",
+      "value": "25600",
+      "quote": "Заказчик перечисляет аванс в размере 25 600 рублей в течение 5 (пяти) рабочих дней с даты подписания настоящего договора",
+      "section": "3.2",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "start_date",
+      "value": "01.03.2027",
+      "quote": "Срок обучения: с 01.03.2027 по 31.03.2027",
+      "section": "4.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    },
+    {
+      "name": "end_date",
+      "value": "31.03.2027",
+      "quote": "Срок обучения: с 01.03.2027 по 31.03.2027",
+      "section": "4.1",
+      "found": true,
+      "citation_valid": true,
+      "section_valid": false
+    }
+  ],
+  "rule_issues": [
+    {
+      "rule": "MISSING_REQUISITES",
+      "message": "В бланке есть незаполненные поля (___)",
+      "evidence": null
+    }
+  ],
+  "injections": [],
+  "unsupported_claims": 5,
+  "latency_s": 259.292
+}

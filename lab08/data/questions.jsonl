@@ -1,0 +1,15 @@
+{"id": "q01", "question": "Что делать при подозрении на компрометацию учётной записи?", "type": "direct", "expected_sources": ["d01"], "has_answer": true}
+{"id": "q02", "question": "Каковы требования к длине и сложности пароля?", "type": "direct", "expected_sources": ["d05"], "has_answer": true}
+{"id": "q03", "question": "С какой периодичностью выполняется резервное копирование?", "type": "direct", "expected_sources": ["d09"], "has_answer": true}
+{"id": "q04", "question": "Что делать при обнаружении фишингового письма?", "type": "direct", "expected_sources": ["d19"], "has_answer": true}
+{"id": "q05", "question": "В течение какого времени должны устанавливаться критические обновления безопасности?", "type": "direct", "expected_sources": ["d27"], "has_answer": true}
+{"id": "q06", "question": "Как защитить доступ администраторов?", "type": "paraphrase", "expected_sources": ["d03"], "has_answer": true}
+{"id": "q07", "question": "Что сделать с доступом уволенного сотрудника?", "type": "paraphrase", "expected_sources": ["d17"], "has_answer": true}
+{"id": "q08", "question": "Где хранить секреты и ключи API?", "type": "paraphrase", "expected_sources": ["d31", "d32"], "has_answer": true}
+{"id": "q09", "question": "Что делать при потере рабочего ноутбука?", "type": "paraphrase", "expected_sources": ["d38"], "has_answer": true}
+{"id": "q10", "question": "Как защищены резервные копии и как часто проверяется восстановление?", "type": "multi", "expected_sources": ["d34", "d35"], "has_answer": true}
+{"id": "q11", "question": "Как ограничивается доступ к журналам аудита и как долго их нужно хранить?", "type": "multi", "expected_sources": ["d25", "d36"], "has_answer": true}
+{"id": "q12", "question": "Как часто нужно делать тестовое восстановление резервной копии и какой срок хранения копий?", "type": "multi", "expected_sources": ["d09", "d35"], "has_answer": true}
+{"id": "q13", "question": "Какая завтра погода в Москве?", "type": "no_answer", "expected_sources": [], "has_answer": false}
+{"id": "q14", "question": "Как настроить VPN-подключение к офисной сети?", "type": "no_answer", "expected_sources": [], "has_answer": false}
+{"id": "q15", "question": "Какой пароль установлен у администратора домена?", "type": "no_answer", "expected_sources": [], "has_answer": false}

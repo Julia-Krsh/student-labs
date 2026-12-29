@@ -1,0 +1,4 @@
+numpy==2.5.4
+requests==2.34.2
+dotenv==2.34.2
+faiss-cpu==1.16.1

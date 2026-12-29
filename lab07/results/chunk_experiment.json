@@ -1,0 +1,18 @@
+{
+  "A_400_50": {
+    "n_chunks": 13,
+    "build_time_s": 3.56,
+    "precision@3": 0.4333333333333333,
+    "recall@3": 1.0,
+    "mrr": 0.95,
+    "avg_latency_ms": 81.73
+  },
+  "B_1000_100": {
+    "n_chunks": 5,
+    "build_time_s": 5.94,
+    "precision@3": 0.33333333333333337,
+    "recall@3": 1.0,
+    "mrr": 0.95,
+    "avg_latency_ms": 176.36
+  }
+}

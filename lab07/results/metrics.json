@@ -1,0 +1,14 @@
+{
+  "semantic": {
+    "precision@3": 0.4666666666666667,
+    "recall@3": 0.9666666666666666,
+    "mrr": 0.95,
+    "avg_latency_ms": 99.66312999968068
+  },
+  "keyword": {
+    "precision@3": 0.4,
+    "recall@3": 0.9,
+    "mrr": 0.85,
+    "avg_latency_ms": 3.6945900003047427
+  }
+}

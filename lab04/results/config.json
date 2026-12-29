@@ -1,0 +1,15 @@
+{
+  "run_both_2026-12-28T22:07:23.708700": {
+    "models": {
+      "A": "mistralai/ministral-3-3b",
+      "B": "nvidia/nemotron-3-nano-4b"
+    },
+    "prompt_version": "98261a72",
+    "params": {
+      "temperature": 0.0,
+      "maxTokens": 500
+    },
+    "n_tests": 30,
+    "date": "2026-12-28T22:07:23.708341"
+  }
+}

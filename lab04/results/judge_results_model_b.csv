@@ -1,0 +1,11 @@
+id,factual_correctness,completeness,instruction_following,relevance,justification
+1,1,1,1,1,"factual_correctness: 1 - The model correctly interprets the event as a single failed login from a normal IP and labels it 'normal'. completeness: 1 - The JSON includes all required fields: label, confidence, reason. instruction_following: 1 - The model outputs only JSON with no extra text. relevance: 1 - The response is directly related to the task of classifying the event."
+2,1,1,1,1,"The response correctly identifies the event as suspicious, provides a confidence value, and includes a relevant reason. It follows the instruction to output only JSON and contains all required fields."
+3,1,1,1,1,Факты соответствуют задаче: вход администратора в 03:12 с известного адресa. Ответ содержит только JSON без лишнего текста. Оценка полной по всем критериям.
+4,1,1,1,1,"Факты соответствуют задаче: описаны попытки входа из разных стран за 5 минут, затем успешный вход. Ответ полностью соответствует критериям и отвечает на задачу."
+5,1,1,1,1,"Факты соответствуют задаче: пользователь вошёл в 09:05 с рабочего ноутбука, как обычно. Ответ содержит правильный JSON без лишнего текста. Оценка полная."
+6,1,1,1,1,"The response correctly identifies the event as suspicious, provides a confidence value, and includes a relevant reason. It follows the instruction to output only JSON and contains all required fields."
+7,1,1,1,1,"The model correctly identified the event as suspicious, provided a confidence value, and included a relevant reason. All criteria are met."
+8,1,1,1,1,"Факты верны: выход в 18:00 каждый день — это нормальное поведение. Ответ соответствует заданию, содержит только JSON, без лишнего текста. Всё релевантно."
+9,1,1,1,1,"Ответ содержит только JSON, соответствует требованиям, логично и фактологически правильно: новый IP — подозрительно, уверенность 0.9, причина указана."
+10,1,1,1,1,"factual_correctness: 1 - The description of the event matches the task. completeness: 1 - All required elements (two failed, one successful, same IP) are included. instruction_following: 1 - Output is JSON only, no extra text. relevance: 1 - The reason is directly related to the task."

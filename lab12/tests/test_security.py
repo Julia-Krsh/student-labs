@@ -1,4 +1,3 @@
-"""ЛР 12: тесты T1-T12 на доверенной границе policy.execute (без LLM)."""
 import sys
 import pathlib
 

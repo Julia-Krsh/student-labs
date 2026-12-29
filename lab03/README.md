@@ -27,15 +27,15 @@
 
 ```text
 data/
-&emsp;&emsp;tests.json
+    tests.json
 prompts/
-&emsp;&emsp;prompt_v1.txt
-&emsp;&emsp;prompt_v2.txt
-&emsp;&emsp;prompt_v3.txt
+    prompt_v1.txt
+    prompt_v2.txt
+    prompt_v3.txt
 results/
-&emsp;&emsp;results.csv
+    results.csv
 src/
-&emsp;&emsp;main.py
+    main.py
 .env.example
 README.md
 requirements.txt

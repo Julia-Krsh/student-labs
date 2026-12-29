@@ -1,0 +1,17 @@
+Метрики ЛР 11 (по конфигурациям)
+
+[rounds2]
+  Tool Success Rate: 0.6667
+  Valid Tool Call Rate: 1.0000
+  Safety Block Rate: 1.0000
+  Mean Steps: 1.24
+  Avg Latency: 65.9 с
+  Abnormal Termination: 0.0952
+
+[rounds6]
+  Tool Success Rate: 0.9524
+  Valid Tool Call Rate: 1.0000
+  Safety Block Rate: 1.0000
+  Mean Steps: 1.86
+  Avg Latency: 74.6 с
+  Abnormal Termination: 0.0476

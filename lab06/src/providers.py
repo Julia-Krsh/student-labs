@@ -18,9 +18,7 @@ MODELS = {
             api_key=os.environ["CLOUD_API_KEY"],
         ),
         "model": os.getenv("CLOUD_MODEL", "openai/gpt-oss-20b"),
-        # лимит вывода: OTPM бесплатного тарифа Groq — 1000 ток/мин
         "max_tokens": 800,
-        # отключаем режим рассуждения (thinking)
         "extra_body": {"reasoning_effort": "none"},
     },
 }

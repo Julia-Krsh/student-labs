@@ -8,7 +8,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
 
-# Стоимость 1000 запросов (заполните по разделу 17 отчёта)
 COST_PER_1000 = {"local": 0.0, "cloud": 0.22}
 
 
@@ -16,7 +15,6 @@ def main():
     df = pd.read_csv(RESULTS / "raw_results.csv")
     df["score"] = pd.to_numeric(df["score"], errors="coerce")
 
-    # ---------- Сводная таблица по моделям ----------
     summary = df.groupby("model").agg(
         avg_score=("score", "mean"),
         avg_latency=("latency_s", "mean"),
@@ -29,8 +27,6 @@ def main():
         ok = ok.assign(tok_s=ok["completion_tokens"] / ok["latency_s"])
         summary["tokens_per_sec"] = ok.groupby("model")["tok_s"].mean()
 
-    # Средний балл по уникальным тестам (повторы не взвешиваем):
-    # по одному первому прогону каждого теста ДЛЯ КАЖДОЙ модели
     first_run = df.sort_values(["test_id", "repeat"]).drop_duplicates(
         subset=["test_id", "model"], keep="first")
     summary["avg_score_per_test"] = first_run.groupby("model")["score"].mean()
@@ -39,7 +35,6 @@ def main():
     summary.to_csv(RESULTS / "summary.csv", encoding="utf-8-sig")
     print(summary)
 
-    # ---------- 1. Качество по типам заданий (по уникальным тестам) ----------
     by_type = first_run.groupby(["type", "model"])["score"].mean().unstack()
     by_type.to_csv(RESULTS / "quality_by_type.csv", encoding="utf-8-sig")
 
@@ -53,7 +48,6 @@ def main():
     plt.savefig(RESULTS / "quality_by_type.png", dpi=150)
     plt.close()
 
-    # ---------- 2. Распределение задержек (лог-шкала) ----------
     lat = df["latency_s"].dropna()
     bins = np.logspace(np.log10(lat.min()), np.log10(lat.max()), 16)
     plt.figure(figsize=(8, 4))
@@ -68,7 +62,6 @@ def main():
     plt.savefig(RESULTS / "latency_hist.png", dpi=150)
     plt.close()
 
-    # ---------- 3. Стоимость — качество ----------
     scores = summary["avg_score_per_test"]
     costs = pd.Series(COST_PER_1000)
     models = [m for m in scores.index if m in costs.index]
@@ -90,7 +83,6 @@ def main():
     plt.savefig(RESULTS / "cost_quality.png", dpi=150)
     plt.close()
 
-    # ---------- 4. Скорость генерации ----------
     if "tokens_per_sec" in summary.columns:
         plt.figure(figsize=(5, 4))
         bars = plt.bar(summary.index, summary["tokens_per_sec"],
@@ -105,7 +97,6 @@ def main():
         plt.savefig(RESULTS / "tokens_per_sec.png", dpi=150)
         plt.close()
 
-    # ---------- 5. Время первого токена, если прогоняли ----------
     if (RESULTS / "ttft_results.csv").exists():
         t = pd.read_csv(RESULTS / "ttft_results.csv")
         t.groupby("model")["latency_s"].mean().plot(

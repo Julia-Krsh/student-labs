@@ -1,0 +1,48 @@
+query_id: P01
+system: Поиск_A
+run: 2
+checked_at: 2026-12-29T03:15+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Три модели SOC: суть различий Все три подхода решают одну задачу — круглосуточное выявление и реагирование на инциденты ИБ. Разница в том, **кто владеет инфраструктурой, командой и процессами**: компания, внешний провайдер или они вместе. Выбор упирается в три переменные: бюджет, скорость запуска и наличие кадров. [```13```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/) Полный контроль CAPEX и кадры **Внутренний (in-house) SOC** — собственная команда, SIEM-инфраструктура и процессы внутри компании. Максимальный контроль над данными и реагированием, глубокое знание бизнес-контекста, без задержек на передачу инцидентов внешнему подрядчику. Обратная сторона: высокие CAPEX (SIEM, SOAR, EDR, серверы) и OPEX (зарплаты L1–L3 плюс руководитель), старт от 6 до 18 месяцев, а команду из 6–8 человек на 24/7 ещё нужно найти и удержать — на рынке хронический дефицит аналитиков L2–L3. [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/)[```5```](https://habr.com/ru/companies/k2tech/articles/836552/) Оправдан для крупных организаций (условно от 1000–2000 узлов инфраструктуры) с высокой ИБ-зрелостью, стабильным бюджетом от 50–100 млн ₽ в год и жёсткими требованиями к суверенитету данных: банки, госструктуры, компании с КИИ и гостайной. [```1```](https://soc.credos.ru/blog/kak-vybrat-soc)[```13```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/) Запуск 2–4 недели Зависимость от провайдера **Аутсорс (SOCaaS / MSSP)** — провайдер берёт мониторинг, разбор инцидентов и реагирование на себя, заказчик платит подписку. Капзатраты нулевые, старт за 2–4 недели, а по совокупной стоимости за три года это обычно дешевле собственной команды в 5–10 раз. Отдача больших затрат в OPEX даёт предсказуемый бюджет и лёгкую масштабируемость. [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/)[```13```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/) Компромиссы: часть процессов уходит за периметр, кастомизация под специфику бизнеса ограничена, нужен защищённый канал передачи событий и заранее продуманный «план выхода» из зависимости от провайдера. Заказчик всё равно остаётся активным участником — контролирует работу провайдера и обменивается информацией о событиях. Оптимален для среднего бизнеса от ~50 до 500 рабочих станций. [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/)[```1```](https://soc.credos.ru/blog/kak-vybrat-soc) Баланс цены и контроля Нужно разграничение ролей **Гибридный SOC** — ядро остаётся у компании, рутину забирает провайдер. Классическая схема: своя SIEM плюс 1–2 штатных специалиста ИБ (политики, работа с бизнесом, расследование чувствительных инцидентов), а круглосуточный дежурный мониторинг L1–L3 обеспечивает провайдер. События с систем-источников остаются в вашей инфраструктуре, а регламенты и контент при переходе на полный in-house наследуются безшовно — это готовая дорожка к поэтапному строительству собственного SOC. [```1```](https://soc.credos.ru/blog/kak-vybrat-soc)[```4```](https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy) Требует чёткого разграничения зон ответственности и доступа, слаженной коммуникации между командами и затрат на собственную инфраструктуру — при больших объёмах может выйти даже дороже инхауса. Подходит компаниям на 200–500 узлов, у которых уже есть инвестиции в SIEM/SOAR, но не хватает людей на 24/7. [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/)[```5```](https://habr.com/ru/companies/k2tech/articles/836552/) Сравнение по ключевым критериям | Критерий | Внутренний | Аутсорс (SOCaaS) | Гибрид |
+
+| --- | --- | --- | --- |
+
+| Стартовые инвестиции | Высокие: SIEM, серверы, лицензии, команда [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Нулевые, только подписка [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Средние: своя SIEM + меньшая команда [```5```](https://habr.com/ru/companies/k2tech/articles/836552/) |
+
+| Время до запуска | 6–18 месяцев [```13```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/) | 2–4 недели [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) | 1–2 месяца [```7```](https://in4security.com/soc) |
+
+| Покрытие 24/7 | Нужно 6–8 человек посменно — сложнее всего [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) | Дежурная смена провайдера 24/7/365 [```6```](https://soc.credos.ru/) | Провайдер дежурит ночью и в выходные [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) |
+
+| Контроль над данными и процессами | Максимальный [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Ограниченный, часть процессов за периметром [```11```](https://infars.ru/blog/virtualnye-soc-novye-podkhody-k-monitoringu-i-reagirovaniyu-na-intsidenty/) | Ключевые системы и решения — у вас [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) |
+
+| Знание бизнес-контекста | Глубокое [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) | Общее, требует регулярного обмена контекстом [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Высокое у штатного специалиста [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) |
+
+| Масштабируемость | Сложная: рост = новые наймы и лицензии [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) | Лёгкая, тарифы от объёма событий [```7```](https://in4security.com/soc) | Хорошая при готовности докупать инфраструктуру [```5```](https://habr.com/ru/companies/k2tech/articles/836552/) |
+
+| Соответствие 187-ФЗ/ГОССОПКА | Да | Да при лицензиях провайдера ФСТЭК/ФСБ [```1```](https://soc.credos.ru/blog/kak-vybrat-soc) | Да | 💡 По опросу экспертов рынка, у российского бизнеса распределение сейчас примерно такое: инхаус — 34%, гибрид — 31%, коммерческий облачный — 4%, без SOC — 25%. При этом тренд гибрида устойчиво растёт: часть зрителей вебинара анонсировала движение именно в гибридную модель. [```3```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025) Частая ошибка выбора **SIEM ≠ SOC.** Коробочное решение без команды, процессов и правил корреляции — это просто система сбора событий, а не центр мониторинга. И наоборот: дешёвый аутсорс без реальных аналитиков — SIEM без мониторинга. Перед подпиской проверяйте у провайдера собственную SIEM-инфраструктуру и лицензии ФСТЭК/ФСБ, а не только ценник. [```5```](https://habr.com/ru/companies/k2tech/articles/836552/)[```1```](https://soc.credos.ru/blog/kak-vybrat-soc) Как выбрать по размеру организации - **До ~500 узлов** — аутсорс: экономия 10–20 раз против собственного SOC, запуск за недели. [```1```](https://soc.credos.ru/blog/kak-vybrat-soc)
+
+- **200–500 узлов и хотя бы один штатный ИБ-специалист** — гибрид: контроль над данными и политиками сохраняется, дежурство передаётся провайдеру. [```1```](https://soc.credos.ru/blog/kak-vybrat-soc)
+
+- **От 1000–2000 узлов + жёсткий суверенитет данных (банки, госструктуры, КИИ)** — свой SOC; гибрид или аутсорс здесь выступают этапом перехода, пока команда и процессы не выстроены. [```1```](https://soc.credos.ru/blog/kak-vybrat-soc)[```3```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025)
+
+- **Есть SIEM/SOAR, но нет команды на 24/7** — гибрид с передачей мониторинга провайдеру. [```2```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) Если скажете масштаб вашей инфраструктуры (число рабочих станций, сектора и регуляторные требования), могу сузить выбор до одной модели и прикинуть бюджет.
+
+=== ИСТОЧНИКИ ===
+https://soc.credos.ru/blog/kak-vybrat-soc?ysclid=my7s1ma3me577508049
+https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/
+https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025?ysclid=my7s1r0wmg512685758
+https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy
+https://habr.com/ru/companies/k2tech/articles/836552/?ysclid=my7s1yihmi326194719
+https://soc.credos.ru/?ysclid=my7s223omk149549803
+https://in4security.com/soc?ysclid=my7s24p1ml442450501
+https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/
+https://www.securitylab.ru/analytics/489791.php
+https://rt-solar.ru/services/jsoc/soc/tarify/?ysclid=my7s2f9wmo468250104
+https://infars.ru/blog/virtualnye-soc-novye-podkhody-k-monitoringu-i-reagirovaniyu-na-intsidenty/
+https://blog.infra-tech.ru/chto-takoe-soc/
+https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/

@@ -1,0 +1,54 @@
+query_id: R01
+system: Поиск_A
+run: 2
+checked_at: 2026-12-29T03:17+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Главный принцип: лицензия подтверждает право на работу, но не качество. О компетенциях поставщика судят по совокупности — допуски, квалификация команды, опыт и зрелость процессов. Разберу по уровням проверки. Шаг 1. Формальные допуски и реестры регуляторов Начните с документов: без них остальные проверки бессмысленны. Какие лицензии нужны — зависит от вида работ, а не от факта «работы с ИБ»: отдельной «лицензии на КИИ» не существует. [```9```](https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/) | Лицензия | Кому и зачем | Где проверить |
+
+| --- | --- | --- |
+
+| **ФСТЭК на ТЗКИ** | Аудит и контроль защищённости, обследования, внедрение и сопровождение СЗИ, аттестация | Реестр ФСТЭК: [reestr.fstec.ru/reg1](https://reestr.fstec.ru/reg1) |
+
+| **ФСБ (шифрование, СКЗИ)** | Поставка, настройка, обслуживание криптографических средств, VPN на базе СКЗИ, услуги шифрования | Запрос в территориальное управление ФСБ — реестр не публичный |
+
+| **ФСБ (гостайна)** | Доступ к сведениям, составляющим гостайну; допуски персонала | ФСБ России |
+
+| **ФСТЭК на разработку СЗИ** (ПП № 171) | Если подрядчик разрабатывает собственные средства защиты | Реестр ФСТЭК [```3```](https://reestr.fstec.ru/reg1)[```6```](https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/)[```9```](https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/) | **Как проверять в реестре:** запрашивайте у подрядчика номер лицензии, затем ищите запись по ИНН и полному наименованию. Сверьте три вещи: **статус** (действующая, не приостановлена ли), **перечень разрешённых видов работ** (лицензия на мониторинг не покрывает проектирование систем защиты) и **срок действия**. Скан документа без сверки с реестром недостаточен — реестр ФСТЭК открыт, проверка занимает пару минут, и её результат стоит сохранить скриншотом для аудита. [```1```](https://www.rnt.ru/glossary/reestr-fstek/)[```10```](https://system-networks.ru/blog/fstec-licenziya-zachem-nuzhna) Частая ловушка: подрядчик показывает нотификацию ФСБ, сертификат или лицензию ФСТЭК там, где по закону нужно разрешение другого органа. Либо лицензией фирмы-«сестры», совпадающей брендом и руководителем, но принадлежащей другому юрлицу. Документ должен принадлежать именно юридическому лицу, которое подписывает договор. [```2```](https://certification.vnesenie-v-reestr.ru/news/reestr-litsenziy-fsb-kak-proverit-litsenziyu) Шаг 2. Квалификация команды За лицензией стоят конкретные люди, и это легко проверить запросом обезличенного списка ключевых специалистов: - **Штатные специалисты ИБ** — для лицензиата ФСТЭК это требование самого лицензирования: минимум три специалиста с профильным образованием или переподготовкой и стажем от трёх лет.
+
+- **Профессиональные сертификации** — CISSP, CISA, OSCP, CISM по закону не обязательны, но показывают зрелость команды. Полезно убедиться, что они у инженеров, которые будут вести именно ваш проект, а не у руководства для витрины.
+
+- **Размер штата** — для проектов на объектах КИИ ориентир — не меньше десяти инженеров ИБ в штате, а не полный аутсорс «одного человека на всё». [```5```](https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii)[```6```](https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/) Шаг 3. Опыт, репутация и реальные процессы Тут показателен реальный кейс: компания с действующей лицензией ФСТЭК подписала договор на защиту ГИС, а через год выяснилось, что СЗИ не сертифицированы, персонал не обучен, а политика ИБ скачана из интернета и не обновлялась. Лицензия была — безопасности не было. Поэтому за документами проверяйте практику: [```7```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/) - **Референсы в вашей отрасли** — запросите список проектов и попросите возможность связаться с двумя-тремя клиентами напрямую. Особенно важен опыт работы именно с вашим типом систем: КИИ, ГИС, банки, АСУ ТП — требования разные. [```5```](https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii)
+
+- **Сама лицензия как сигнал качества** — сверьте, какие виды работ входят в неё: аудит и контроль защищённости должны быть вписаны явно, а не «подразумеваться». [```6```](https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/)
+
+- **Независимые сертификаты и подтверждения** — ISO/IEC 27001, аттестат соответствия ФСТЭК, PCI DSS, заключения внешних аудитов, отчёты по тестированию на проникновение. [```8```](https://dzen.ru/a/aTfFD6Hk9E12YSlz)
+
+- **Реальные процессы** — какие СЗИ использует сам подрядчик, как обновляются их базы, кто отвечает за ИБ внутри компании, как обучается персонал, есть ли внутренние регламенты и что было с утечками. [```7```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)
+
+- **Публичная репутация** — рейтинги интеграторов (CNews, TAdviser), отзывы, история на рынке от пяти лет. [```5```](https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii) Шаг 4. Доказательства на практике Перед подписанием договора попросите то, что нельзя «нарисовать»: - обезличенный **пример отчёта** по завершённому аудиту — сразу видно уровень методологии;
+
+- описание **методики** работы и то, как подрядчик предлагает организовать сопровождение после сдачи результатов;
+
+- для финансовых организаций — соблюдение требования **независимости** проверяющей организации по ГОСТ Р 57580.2: она не должна быть связана с теми, кто внедрял или сопровождает ваши системы. [```11```](https://obit.ru/blog/informatsionnaya-bezopasnost/chto-takoe-audit-ib/)[```15```](https://habr.com/ru/articles/1107488/) Шаг 5. Закрепите требования в договоре Самая частая ошибка после выбора — общая формулировка «обеспечить безопасность». Вместо неё зафиксируйте конкретику: какие СЗИ из реестра ФСТЭК используются, периодичность обновлений, журналирование событий и предоставление логов по запросу, режим и объём доступа подрядчика, порядок реагирования на инциденты. Помните: ответственность перед регулятором за действия подрядчика несёте вы — оператор персональных данных или субъект КИИ, а не исполнитель. [```7```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)[```9```](https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/) Сводный чек-лист **Лицензия ФСТЭК ТЗКИ** действующая, виды работ покрывают вашу задачу **Лицензия ФСБ** — только если работы затрагивают СКЗИ или гостайну **Запись сверена по ИНН и названию** в реестре, скриншот сохранён **Квалификация инженеров** — образование, стаж, сертификаты CISSP/CISA/OSCP **Референсы в вашей отрасли**, связь с 2–3 клиентами получена **Сертификации и аттестаты** подрядчика — ISO 27001, ФСТЭК, PCI DSS **Пример отчёта и методика** запрошены и изучены **Конкретные меры и ответственность** прописаны в договоре **NDA и условия защиты данных** подписаны Перепроверяйте раз в год Сертификаты и лицензии могут быть приостановлены или аннулированы досрочно, а статус в реестре меняется. Плановая перепроверка контрагента раз в год — дешёвая страховка от сюрприза на проверке регулятора. [```1```](https://www.rnt.ru/glossary/reestr-fstek/) Если расскажете, какие именно услуги ИБ вам нужны — аудит, SOC, сопровождение СЗИ, защита персональных данных или объекты КИИ, — сужу список проверок до конкретных требований по вашему случаю.
+
+=== ИСТОЧНИКИ ===
+https://www.rnt.ru/glossary/reestr-fstek/
+https://certification.vnesenie-v-reestr.ru/news/reestr-litsenziy-fsb-kak-proverit-litsenziyu
+https://reestr.fstec.ru/reg1
+https://www.uplab.ru/blog/sertifikacija-fstjek/
+https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii
+https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/
+https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/?ysclid=my7s479xnk783604033
+https://dzen.ru/a/aTfFD6Hk9E12YSlz
+https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/
+https://system-networks.ru/blog/fstec-licenziya-zachem-nuzhna
+https://obit.ru/blog/informatsionnaya-bezopasnost/chto-takoe-audit-ib/
+https://compliance-control.ru/blog/tehnicheskaya-zashhita-informaczii-i-sredstva-zashhity-informaczionnoj-bezopasnosti-mery-szi-i-bezopasnost-setej-v-2025-2026/
+https://www.anti-malware.ru/analytics/Technology_Analysis/Certifications-in-information-security?ysclid=my7s4o16nq808388754
+https://www.infosec.ru/uslugi/sootvetstvie-trebovaniyam/attestatsiya-is-obrabatyvayushchikh-svedeniya-konfidentsialnogo-kharaktera/
+https://habr.com/ru/articles/1107488/?ysclid=my7s4t59ns464594267

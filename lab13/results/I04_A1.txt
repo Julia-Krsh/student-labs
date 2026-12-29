@@ -1,0 +1,27 @@
+query_id: I04
+system: Поиск_A
+run: 1
+checked_at: 2026-12-29T02:44+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Коротко У исполнителя пентеста стоит запросить **три группы документов**: юридический пакет (договор, NDA, ТЗ, правила проведения работ), подтверждение квалификации (лицензии, сертификаты, методика) и итоговый комплект (отчёт, акт, результаты перепроверки). Начинать работы без подписанных правил проведения работ нельзя — без них «тест» юридически превращается в несанкционированный доступ. Юридический пакет до начала работ Договор оказания услуг с разделами о конфиденциальности, обработке персональных данных и ответственности за сбои и простои Соглашение о неразглашении (NDA) — до передачи любых доступов, архитектуры и исходников Техническое задание с целями, методикой (black/gray/white box) и критериями приёмки Правила проведения работ (Rules of Engagement): перечень объектов, запреты, окно тестирования, контакты При тестировании команды и физпроникновении — письмо-разрешение на имя исполнителя Ключевой документ — именно правила проведения работ. В них фиксируют точный перечень доменов, IP-адресов, приложений и сетей, отдельный список того, чего трогать нельзя (продуктивные базы, системы управления производством), разрешённые методы, ограничение по времени, порядок экстренной остановки и каналы связи. Всё, что не указано, по умолчанию считается запрещённым. [```5```](https://obit.ru/blog/informatsionnaya-bezopasnost/yuridicheskaya-storona-pentesta-dogovor-granitsy-rabot-soglasovaniya/) В правилах или договоре также стоит закрепить: запрет DoS-атак и конкретных эксплойтов, уведомление вашей мониторинговой команды перед активной фазой, порядок хранения и уничтожения артефактов (логов, дампов, учёток) после завершения проекта. [```8```](https://vfs.consulting/cs/dogovor-na-pentest-riski/)[```6```](https://www.securitylab.ru/analytics/536552.php) Подтверждение квалификации исполнителя Лицензия ФСТЭК на ТЗКИ — проверьте номер по открытому реестру на сайте ведомства Лицензия ФСБ на работы с СКЗИ — только если тест затрагивает шифровальные средства Сертификаты специалистов: OSCP, OSEP, CCEH, CREST и аналоги, опыт в bug bounty Описание методологии (OSSTMM, PTES, OWASP Testing Guide) и шаблон примера отчёта Референс-лист и отзывы клиентов — обычно под NDA Лицензия ФСТЭК на техническую защиту конфиденциальной информации даёт право на контроль защищённости и делает отчёт весомым перед регулятором и вашими заказчиками. Лицензию ФСБ на криптографию запрашивайте только если в проекте есть установка и обслуживание СКЗИ — для обычной проверки защищённости она не нужна. [```14```](https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/) Комплект по итогам работ Полный отчёт о тестировании: техническая часть с PoC и управленческое резюме Акт выполненных работ Отчёт о перепроверке устранённых уязвимостей Письмо-подтверждение проведения пентеста для партнёров и аудиторов — при необходимости Подтверждение уничтожения полученных в ходе работ данных и доступов Перепроверка устранения уязвимостей обычно входит в договор отдельным этапом — уточните её сроки заранее: например, в течение 10 рабочих дней после вашего запроса. [```1```](https://www.deteact.ru/faq) Чего не должно быть Если исполнитель предлагает начать работы «до оформления договора» или отказывается подписывать правила проведения работ — это повод не работать с ним: без письменного разрешения и перечня объектов проверка становится несанкционированным доступом, и риски понесут обе стороны. [```5```](https://obit.ru/blog/informatsionnaya-bezopasnost/yuridicheskaya-storona-pentesta-dogovor-granitsy-rabot-soglasovaniya/) Хотите, могу составить шаблон ТЗ на пентест или чек-лист выбора подрядчика — под ваш сценарий, внешний периметр или внутренняя сеть.
+
+=== ИСТОЧНИКИ ===
+https://www.deteact.ru/faq
+https://www.credos.ru/articles-info/model-ugroz-bezopasnosti-informatsii/
+https://infostart.ru/1c/articles/2313685/
+https://habr.com/ru/companies/abp2b/articles/1125148/?ysclid=my7qy8687j101285185
+https://obit.ru/blog/informatsionnaya-bezopasnost/yuridicheskaya-storona-pentesta-dogovor-granitsy-rabot-soglasovaniya/
+https://www.securitylab.ru/analytics/536552.php
+https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement
+https://vfs.consulting/cs/dogovor-na-pentest-riski/
+https://www.garant.ru/products/ipo/prime/doc/71152170/
+https://habr.com/ru/companies/jetinfosystems/articles/489234/?ysclid=my7qytpe7p126642447
+https://fstec.ru/dokumenty/vse-dokumenty/perechni/perechen-dokumentov-neobkhodimykh-dlya-polucheniya-litsenzii-na-deyatelnost-po-tekhnicheskoj-zashchite-konfidentsialnoj-informatsii
+https://uibcom.ru/services/litsenzirovanie-ib/
+https://fstec.infobezopasnost.ru/stati/spisok-dokumentov-neobhodimyh-dlya-polucheniya-licenzii-fstek/
+https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/

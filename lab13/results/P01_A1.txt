@@ -1,0 +1,41 @@
+query_id: P01
+system: Поиск_A
+run: 1
+checked_at: 2026-12-29T02:54+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Коротко: **для большинства компаний оптимален гибрид (co-managed SOC)** — он сочетает контроль и внешнюю экспертизу. Полный инхаус оправдан только у крупных компаний с бюджетом от десятков миллионов и критичными к утечке данными, а чистый аутсорс — у малого и среднего бизнеса, которому нужна работающая защита «здесь и сейчас». [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/)[```10```](https://underdefense.com/blog/managed-soc/) Сравнение по ключевым критериям | Критерий | 🔒 Внутренний (in-house) | 🌐 Аутсорс (MSSP/MDR) | ⚖️ Гибрид |
+
+|---|---|---|---|
+
+| Контроль над данными и процессами | Полный, всё внутри периметра | Ограниченный, процессы у провайдера | Разделённый: SIEM и ключевые решения у вас |
+
+| Затраты | Максимальные: CAPEX в сотни млн ₽ плюс постоянный OPEX на команду [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | OPEX, как правило в 3–5 раз ниже инхауса [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/) | Дороже аутсорса, но дешевле инхауса; всё же нужна базовая ИБ-команда [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) |
+
+| Запуск | 6–18 месяцев до рабочей зрелости [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | 2–4 недели [```10```](https://underdefense.com/blog/managed-soc/) | 3–4 месяца из-за внедрения своей SIEM [```2```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025) |
+
+| Команда | Минимум 8–12 аналитиков L1 для круглосуточных смен, ещё L2/L3 [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/) | Не нужна, входят в подписку | Небольшая внутренняя команда: 2–5 человек на стратегию, надзор и L3 [```7```](https://www.arpatech.com/blog/in-house-vs-managed-soc/) |
+
+| Мониторинг 24/7 | Только при полной сменной команде, иначе пробелы | Гарантирован по SLA (реакция 15–60 мин) [```7```](https://www.arpatech.com/blog/in-house-vs-managed-soc/) | Провайдер закрывает ночные смены и пики, внутренние — рабочие часы |
+
+| Регуляторика и конфиденциальность | Идеально для КИИ и требований ФСТЭК [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Нужен защищённый канал передачи событий [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | События остаются в вашей инфраструктуре [```5```](https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy) |
+
+| Гибкость и кастомизация | Максимальная | Ограниченная, часто «коробочные» наборы технологий [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/) | Высокая: свои настройки плюс экспертиза провайдера |
+
+| Главный риск | Дефицит кадров, текучка (аналитик редко сидит дольше 18 месяцев) [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/) | Привязка к провайдеру, слабая погружённость в специфику бизнеса [```8```](https://habr.com/ru/companies/k2tech/articles/836552/) | Нужна чёткая матрица ответственности и сильная координация команд [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) | Когда выбирать каждую модель Инхаус Полный контроль Выбирайте, если бюджет ИБ от ~$5 млн в год, в команде 15+ специалистов, данные секретные или регулятор требует хранения событий только у вас: оборонка, госсектор, КИИ. [```10```](https://underdefense.com/blog/managed-soc/)[```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) Аутсорс Быстро и без CAPEX Лучший вариант для МСБ и компаний без своей ИБ-команды: профессиональный мониторинг по подписке, без найма и закупок. В B2B-сегменте спрос на облачные SOC держится на уровне ~80%. [```4```](https://www.ussc.ru/news/smi-o-nas/vnutrenniy-ili-autsorsingovyy-soc-chto-vybrat-biznesu-/)[```2```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025) Гибрид Баланс Самая популярная и перспективная модель: классический вариант — своя SIEM, а внешний провайдер ведёт мониторинг и разбор инцидентов L1–L3. Особенно хорош, если уже вложились в SIEM/SOAR, но команду собрать не удалось. [```2```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025)[```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) Детали, которые легко упустить **Математика ночных смен беспощадна.** Чтобы один аналитик был у монитора 24/7, нужно 5–6 ставок (168 часов в неделю ÷ 40), а с резервированием — 8–12 человек только на первой линии, плюс менеджер и L2/L3. Ночные смены обходятся дороже на 15–30% и текут вдвое быстрее. Это главная причина провалов инхаус-SOC. [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/) **Аутсорс ≠ самоустранение.** Заказчик остаётся активным участником: контролирует провайдера, выполняет его рекомендации и регулярно обменивается информацией о событиях. И заранее продумайте «план выхода» — зависимость от одного провайдера накапливается. [```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/) **Гибрид — это ещё и этап миграции.** Многие крупные компании используют внешний SOC как переходную ступень к собственному: сервис закрывает переходный период, пока вы набираете команду, а потом SIEM, регламенты и даже контент можно перевести под свой контроль почти бесшовно. [```5```](https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy) **Деньги на горизонте трёх лет:** на горизонте 3 лет аутсорс обычно дешевле за счёт экономии на мощностях и лицензиях, а при сроке дольше трёх лет инхаус может выйти выгоднее — если команда при этом не уйдёт к конкурентам. [```2```](https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025) Типовая ошибка выбора Не выбирайте инхаус «ради контроля», если у вас нет минимум 8–10 сильных специалистов и устойчивого бюджета: 6–18 месяцев на запуск означают открытую дверь для атак всё это время. И наоборот: не ставьте всё на аутсорс, если данные настолько чувствительны, что их вывод за периметр недопустим по закону. [```3```](https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/)[```1```](https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/)
+
+=== ИСТОЧНИКИ ===
+https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/
+https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025
+https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/
+https://www.ussc.ru/news/smi-o-nas/vnutrenniy-ili-autsorsingovyy-soc-chto-vybrat-biznesu-/
+https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy
+https://www.cyberquell.com/blog/managed-soc-vs-in-house-soc-which-one-really-breaks-first
+https://www.arpatech.com/blog/in-house-vs-managed-soc/
+https://habr.com/ru/companies/k2tech/articles/836552/?ysclid=my7rawklcy326566565
+https://wizardcyber.com/learning-hub/learning-post/in-house-soc-vs-managed-soc-which-is-right-for-you/
+https://underdefense.com/blog/managed-soc/

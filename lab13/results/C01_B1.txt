@@ -1,0 +1,42 @@
+query_id: C01
+system: Поиск_B
+run: 1
+checked_at: 2026-12-28T02:50+06:00
+search_mode: web (умный поиск)
+region: не предусмотрен интерфейсом
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+
+В Москве услуги SOC (центра мониторинга безопасности / Security Operations Center) предоставляют множество компаний, основные поставщики услуг перечислены ниже:
+
+Основные поставщики услуг SOC в Москве
+Поставщик услуг	Штаб-квартира / расположение	Особенности
+Solar JSOC (ГК «Солар»)	Москва	Крупнейший коммерческий SOC в России, филиалы в Москве, Нижнем Новгороде, Самаре, Хабаровске
+BI.ZONE SOC	Москва	Обслуживает более 200 клиентов, центры обработки данных уровня Tier III
+IZ:SOC (ГК «Информзащита»)	Москва	Ориентирован на государственный сектор, крупные предприятия и средний/малый бизнес
+RED Security SOC	Москва	Ориентирован на крупные предприятия, средний бизнес и госсектор
+SOC ПМ (АО «Перспективный мониторинг»)	Москва	Входит в ГК «ИнфоТеКС», работает с 2014 года, имеет центр ГосСОПКА класса «А»
+Angara SOC	Москва	Аккредитованный участник информационного обмена с ФинЦЕРТ Банка России, центр ГосСОПКА класса «А»
+ICL Services SOC	Москва и регионы России	Аутсорсинг SOC, ежемесячная оплата
+Т1 Облако (в партнёрстве с УЦСБ)	Москва	Облачный SOC, подключён к ГосСОПКА
+UserGate	Москва (фронт-офис), Новосибирск (разработка)	Запущена услуга SOC-as-a-Service, инфраструктура в Москве и Новосибирске
+INFOSECURITY (ГК Softline)	Москва	Предоставляет услуги реагирования на инциденты SOC
+
+Дополнительная информация
+Указанные поставщики в основном сосредоточены на корпоративных клиентах, государственных учреждениях и субъектах КИИ (критической информационной инфраструктуры). Если вы рассматриваете аутсорсинг SOC, можно обратить внимание на Solar JSOC (крупнейший по масштабу) или Angara SOC (сильная сторона — финансовый сектор). Если вы предпочитаете облачную модель, Т1 Облако и UserGate предлагают услуги SOC-as-a-Service.
+
+=== ИСТОЧНИКИ ===
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I
+https://t1-cloud.ru/about-company/news/kompaniya-t1-oblako-vyshla-na-rynok-monitoringa-informacionnoj-bezopasnosti
+https://www.omp.ru/tpost/4y2fjam8f1-gk-solar
+https://profiles.crustdata.com/company/solar-2115192
+https://www.tadviser.ru/index.php/Компания%3AUserGate%2C_Юзергейт_%28ранее_Entensys%29?cache=no&ptype=product&otr=Энергетика&n_this_page=2
+https://rt-solar.ru/upload/materials/rtk_solar.pdf
+https://profiles.crustdata.com/company/infosecurity
+http://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022?rate=MPU3S3ybKcjPPhvGOYFqE_HNQdEuZ8ysx0OFRA-bNOs
+https://www.emis.com/php/company-profile/RU/Solar_OOO__Moscow___Солар_ООО__Москва___en_3807219.html
+https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/
+https://nbj.ru/blogz/angara/69851/
+https://t1-cloud.ru/service/soc

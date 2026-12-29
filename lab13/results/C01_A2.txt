@@ -1,0 +1,43 @@
+query_id: C01
+system: Поиск_A
+run: 2
+checked_at: 2026-12-29T03:14+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Услугу SOC (центр мониторинга и реагирования на инциденты ИБ) в Москве и по всей России оказывают десятки провайдеров — по оценкам рынка, сейчас их около 20 крупных. Вот основные игроки, к которым можно обратиться. Крупные коммерческие SOC - **[Solar JSOC — ГК «Солар»](https://rt-solar.ru/services/jsoc/soc/)** — один из крупнейших центров мониторинга в стране: 6 филиалов, SLA 24/7, финансовая ответственность до 30 млн руб. по договору. Старт — от 3 млн руб./год (JSOC ONE Start, 250 хостов). [```2```](https://rt-solar.ru/services/jsoc/soc/)
+
+- **[BI.ZONE SOC](https://www.interfax.ru/business/1012128)** — «дочка» Сбера, один из лидеров рынка по объёму бизнеса. [```8```](https://www.interfax.ru/business/1012128)
+
+- **[Positive Technologies (PT ESC)](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)** — экспертный центр безопасности, центр ГосСОПКА, расследование сложных инцидентов и мониторинг. [```6```](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)
+
+- **[Инфосистемы Джет (IZ:SOC / JET CSIRT)](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)** — корпоративный центр мониторинга и реагирования, работает с 2018 года. [```6```](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)
+
+- **[Softline (ISOC)](https://softline.ru/solutions/security/soc)** — облачный SOCaaS на собственной платформе Infosecurity SOC со встроенным SIEM и IRP; вариант «свой SOC под ключ» — 6–12 месяцев, подключение к облаку — 3–4 месяца. [```5```](https://softline.ru/solutions/security/soc)
+
+- **[ICL Services](https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/)** — SOCaaS для среднего и крупного бизнеса, тарифы «Стандарт» и «Профессиональный», опционально threat hunting и киберразведка. От 400 000 руб./мес. [```3```](https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/)
+
+- **[Angara Security](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)** — Angara SOC, корпоративный центр ГосСОПКА класса «А», участник обмена с ФинЦЕРТ. [```6```](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)
+
+- **[РТ-Информационная безопасность (RT Protect SOC)](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)** — предприятие ГК «Ростех», специализируется на объектах КИИ и госструктурах. [```6```](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)
+
+- **[МТС RED / RED Security, МегаФон, К2 Кибербезопасность, Газинформсервис, UserGate](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022)** — тоже развёрнутые коммерческие SOC на российском рынке. [```6```](https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022) Варианты для среднего и малого бизнеса - **[SOC КРЕДО-С](https://soc.credos.ru/)** — мониторинг 24/7 по подписке от 50 000 ₽/мес для компаний до 50 рабочих станций, подключение от 2 недель, SLA до 30 минут на оповещение. Есть гибридная модель: ваш SIEM + их экспертиза. [```1```](https://soc.credos.ru/)
+
+- **[ВИСТЛАН](https://ib.vistlan.ru/)** — аутсорсинг SIEM-мониторинга и DLP на базе КИБ СёрчИнформ: от ~150 000 ₽/мес за 30 ПК (примерно 2 400–5 000 ₽ за рабочее место), данные остаются в контуре заказчика. [```4```](https://ib.vistlan.ru/)
+
+- **[Yandex Cloud](https://yandex.cloud/ru/blog/soc-security-operations-center)** — SOCaaS и облачные инструменты ИБ (Yandex Security Deck, Smart Web Security, Identity Hub) — если удобнее собирать защиту поверх облака. [```7```](https://yandex.cloud/ru/blog/soc-security-operations-center) Рынок растёт примерно на 30% в год и оценивается в 24–25 млрд рублей, поэтому предложений много и цены заметно отличаются: от 50 тыс. ₽/мес у компактных провайдеров до 3–11 млн ₽/год у флагманских сервисов для крупных компаний. [```8```](https://www.interfax.ru/business/1012128)[```2```](https://rt-solar.ru/services/jsoc/soc/) Как выбрать При выборе провайдера смотрите на: **работает ли он с вашей версией SIEM** (Solar SIEM, KUMA, MaxPatrol SIEM, ELK), **модель подключения** — полный аутсорсинг, гибрид или построение своего SOC под ключ, **наличие лицензий ФСТЭК/ФСБ** и статуса центра ГосСОПКА (важно для КИИ и передачи инцидентов в ГосСОПКА), а также **SLA** — время оповещения и реагирования на критичные инциденты. Все перечисленные компании принимают и московских заказчиков, и из регионов. [```2```](https://rt-solar.ru/services/jsoc/soc/)[```5```](https://softline.ru/solutions/security/soc) Если расскажете, какая у вас компания — размер, своя ИБ-команда, объекты КИИ или нет — подскажу, какой формат SOC и какой провайдер из списка больше подойдёт.
+
+=== ИСТОЧНИКИ ===
+https://soc.credos.ru/?ysclid=my7rzne5lg282843585
+https://rt-solar.ru/services/jsoc/soc/?ysclid=my7rzqxilh126107494
+https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/
+https://ib.vistlan.ru/
+https://softline.ru/solutions/security/soc?ysclid=my7s01kyll880468892
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022?ysclid=my7s05film153231725
+https://yandex.cloud/ru/blog/soc-security-operations-center
+https://www.interfax.ru/business/1012128
+https://www.comnews-conferences.ru/ru/conference/tb2025/partners
+https://www.ec-rs.ru/blog/novosti/soc-i-mdr-samyy-bystrorastushchiy-segment-rynka-kiberbezopasnosti-v-2025-godu/

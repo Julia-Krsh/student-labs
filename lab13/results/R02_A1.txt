@@ -1,0 +1,64 @@
+query_id: R02
+system: Поиск_A
+run: 1
+checked_at: 2026-12-29T03:04+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+С подрядчиками по ИБ действительно стоит быть внимательнее: один слабый звено в цепочке может поставить под угрозу ваши данные. Я подобрала признаки, которые стоит отслеживать — они не означают автоматически, что компания плохая, но служат красными флагами для дополнительной проверки. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)[```5```](https://kontur.ru/press/news/87219-ne_schitayut_podryadchikov_sereznoy_ugrozoy)[```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)
+
+
+
+## Что должно насторожить
+
+
+
+* **Формальный подход к лицензиям.** Наличие лицензии ФСТЭК или ФСБ — это лишь право на работу, а не гарантия качества. Тревожно, если подрядчик упирает только на неё, а при детальном расспросе не может внятно рассказать, какие сертифицированные средства защиты (СЗИ) реально использует, как их обновляет, есть ли обученные специалисты. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)
+
+* **Скрытность в методологии.** Если компания отказывается подробно объяснять, как именно проводит аудит или пентестинг, скрывает детали процессов или даёт общие, размытые ответы — это повод задуматься. Надёжные подрядчики обычно открыты: они могут показать примеры отчётов (с обезличенными данными), рассказать, сочетают ли автоматизированные сканеры с ручным анализом. [```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)
+
+* **Слабая техническая база.** Если в разговоре всплывают тревожные детали: используется устаревшее или бесплатное ПО с редкими обновлениями, отсутствуют ключевые инструменты (SIEM для сбора логов, DLP для предотвращения утечек), журналы событий не ведутся или анализируются поверхностно — это серьёзный риск. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)
+
+* **Проблемы с кадровым потенциалом.** Отсутствие у ключевых специалистов профильных сертификатов (OCSP, CISSP или их отечественных аналогов) может говорить о том, что команда не следит за актуальными угрозами. Также тревожно, если подрядчик не может чётко назвать, кто именно будет работать над вашим проектом, и не описывает процедуры замены сотрудника в случае ухода. [```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)[```4```](https://amiga.ru/blog/kak-proverit-it-podryadchika-do-dogovora)
+
+* **Игнорирование субподрядчиков.** Если подрядчик не раскрывает, привлекает ли он сторонних исполнителей (фрилансеров, других фирмы) для части задач, — это риск. Вы можете не знать реальных условий защиты на «последней миле», а через несколько звеньев данные могут оказаться в менее защищённом месте. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)
+
+* **Слабые договорные условия.** Если в проекте нет чётких механизмов защиты: нет жёсткого NDA с конкретными обязательствами, не прописаны сроки и порядок уведомления об инцидентах, отсутствуют санкции за сокрытие проблем или за нарушение условий конфиденциальности — это повышает риски. Также тревожно, если в договоре размыто разграничены зоны ответственности. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)[```6```](https://www.anti-malware.ru/practice/methods/Public-Cloud-Security-AMLive)
+
+* **Отсутствие прозрачности в инцидентах.** Если при возникновении проблемы подрядчик долго молчит, перекладывает вину или не предоставляет деталей о том, что произошло и какие меры приняты, — это плохой знак. Надёжный партнёр будет оперативно информировать и совместно искать решение. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)
+
+* **Несоответствие масштабу задачи.** Если компания, которая явно специализируется на одном сегменте (например, только на финтехе), берётся за проект в совершенно другой отрасли (производство), не демонстрируя адаптации подходов под специфику, — это риск. [```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)
+
+* **История проблем.** Стоит проверить, нет ли у подрядчика повторяющихся судебных споров, связанных с качеством услуг или утечками данных. [```4```](https://amiga.ru/blog/kak-proverit-it-podryadchika-do-dogovora)
+
+
+
+## Как действовать
+
+
+
+Не принимайте решение только по одному признаку. Если что-то вызвало сомнение, проведите углублённую проверку: запросите дополнительные документы, проведите интервью с командой, а в идеале — организуйте пилотный проект, чтобы на практике оценить уровень защиты. [```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)[```10```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)
+
+
+
+Главное — не полагаться слепо на слова. Лучше перестраховаться на этапе выбора, чем потом разбираться с последствиями инцидента. Если после проверки остались сомнения, имеет смысл проконсультироваться с независимым экспертом по ИБ. [```1```](https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/)[```7```](https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti)
+
+=== ИСТОЧНИКИ ===
+https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/?ysclid=my7rmuaohh779262435
+https://www.anti-malware.ru/analytics/Threats_Analysis/Info-sec-risks-when-working-with-contractors?ysclid=my7rmwiohi335299898
+https://rt-solar.ru/services/jsoc/blog/6539/?ysclid=my7rmz1ohj654558282
+https://amiga.ru/blog/kak-proverit-it-podryadchika-do-dogovora?ysclid=my7rn1kthk720276823
+https://kontur.ru/press/news/87219-ne_schitayut_podryadchikov_sereznoy_ugrozoy?ysclid=my7rn5rehl909292189
+https://www.anti-malware.ru/practice/methods/Public-Cloud-Security-AMLive?ysclid=my7rn9bkhm266890722
+https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti?ysclid=my7rncbzhn89477599
+https://in4security.com/articles/drp-navigator-kak-ne-kupit-kota-v-meshke-pod-vidom?ysclid=my7rnh97ho986552181
+https://tr-page.yandex.ru/translate?lang=en-ru\&url=https%3A%2F%2Fwww.tomsguide.com%2Fcomputing%2Fvpns%2F4-ways-to-test-if-your-vpn-provider-is-trustworthy
+https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc?ysclid=my7rnv7whq407333972
+https://www.klerk.ru/blogs/petyhov/617420/?ysclid=my7rnyw4hr832497248
+https://trends.rbc.ru/trends/industry/cmrm/6156d8de9a79476eee3eb348?ysclid=my7ro1oihs501489593
+https://cbr.ru/statichtml/file/59420/st-14-18.pdf?ysclid=my7ro51hht594713826
+https://www.sberbank.ru/ru/s_m_business/pro_business/kak-besplatno-uznat-uroven-riska-blokirovki?ysclid=my7ro7ivhu485187352
+https://bi.zone/expertise/blog/obzor-owasp-top-10-2025/?ysclid=my7ro9v8hv49265667

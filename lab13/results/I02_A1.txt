@@ -1,0 +1,53 @@
+query_id: I02
+system: Поиск_A
+run: 1
+checked_at: 2026-12-29T02:41+06:00
+search_mode: web (умный поиск)
+region: Омск (подставлен автоматически)
+language: ru
+model_version: не указана
+
+=== ПОЛНЫЙ ОТВЕТ СЕРВИСА (без редактирования и сокращений) ===
+Выбор коммерческого SOC — это прежде всего проверка четырёх вещей: **легитимности провайдера, скорости его реакции, глубины детектирования и прозрачности отчётности**. Разложу по группам, так проще не забыть ничего при сравнении кандидатов. Скорость реакции ≤ 15–30 мин Оповещение по критическому инциденту P1 — типичный рыночный ориентир Режим работы 24/7/365 Настоящее круглосуточное дежурство, а не «днём — да» Время запуска 2–4 недели Против 6–18 месяцев на собственный SOC ## Бизнесовые критерии
+
+
+
+- **Лицензии и статусы.** Лицензия ФСТЭК на ТЗКИ — обязательный фильтр: без неё провайдер де-юре не вправе оказывать услуги по защите конфиденциальной информации, включая мониторинг и реагирование. Для субъектов КИИ дополнительно важна работа с ФСБ-сертифицированными каналами и статус корпоративного центра ГосСОПКА с соглашением с НКЦКИ — это нужно для информирования регулятора в установленные сроки. [```1```](https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/)[```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)[```4```](https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc)
+
+- **Сертификаты зрелости.** ISO 27001, ISO 20000, ISO 9001 — сигнал о выстроенных внутренних процессах. Дополнительные плюсы — аккредитация во FIRST или статус CERT. [```3```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)[```4```](https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc)
+
+- **Реальный опыт мониторинга.** Сильный маркер — провайдер сам построил и эксплуатирует собственный SOC и нёс за него ответственность. Спрашивайте кейсы в вашей отрасли: работа с финансами или АСУ ТП требует специфического понимания векторов атак. [```3```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)[```4```](https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc)
+
+- **Спектр услуг.** Мониторинг — минимум; спрашивайте про DFIR (расследования), VM (уязвимости), пентесты и Threat Intelligence. Если завтра понадобится больше «мониторинга», лучше не менять подрядчика. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)[```3```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)
+
+- **Модель тарификации.** Подписка удобна для планирования бюджета, pay-as-you-go — при неравномерной нагрузке. Зафиксируйте, за что платите: за узлы, рабочие места или поток событий. [```1```](https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/)[```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)
+
+
+
+## Технические критерии
+
+
+
+- **Технологический стек.** Ядро — SIEM (собственная платформа или проверенный вендор), плюс SOAR/IRP для реагирования, EDR/XDR и TI-фиды. Собственные разработки у провайдера часто дешевле по совокупному владению, чем связка чужих систем. [```1```](https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/)[```3```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)[```4```](https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc)
+
+- **Глубина детектирования.** Смотрите не на маркетинг, а на измеримое: количество и свежесть правил корреляции (правила, не обновлявшиеся полгода, пропустят новые векторы), покрытие матрицы MITRE ATT\&CK, поведенческую аналитику (UEBA) и актуальные TI-потоки. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)[```9```](https://www.securityvision.ru/blog/soc-chto-eto/)
+
+- **Интеграции.** Готовые коннекторы к вашим EDR, XDR, DLP и基础设施 — SOC должен видеть вашу инфраструктуру, а не ограничиваться абстрактным облаком. Проверьте API и список поддерживаемых платформ. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)
+
+- **Защита передаваемых данных.** Логи содержат конфиденциальное. Требуйте шифрование канала, RBAC, соответствие 152-ФЗ и прозрачную модель: что именно передаётся провайдеру и как обрабатывается. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)
+
+
+
+## Метрики качества в SLA **MTTD** — среднее время обнаружения инцидента, у зрелого SOC часы, не дни **MTTR** — время реагирования/устранения; для критичных сервисов ориентир 30–60 минут **SLA compliance** — доля инцидентов, обработанных в срок, целевой уровень не ниже 95 % **Уровень ложных срабатываний (FPR)** — стремятся к 5 % и ниже Ключевая тонкость: **уточните, что именно измеряет провайдер**. «Реагируем за 15 минут» может означать время до первого уведомления или до начала активных действий — это принципиально разные вещи. Договоритесь о единой методике расчёта: с какого момента идёт отсчёт (алерт или подтверждённый инцидент), учитываются ли нерабочие часы. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/)[```7```](https://www.anti-malware.ru/practice/methods/How-to-measure-cybersecurity-levels)[```10```](https://rt-solar.ru/services/jsoc/blog/6646/) Настоящий SOC или перепродавец? Не все «SOC-провайдеры» ведут реальный мониторинг 24/7 — часть просто перепродаёт иностранные облачные SIEM без собственных аналитиков. Требуйте описание архитектуры, подтверждение, что SIEM развёрнута на российских серверах, и контакты действующих клиентов. [```5```](https://soc.credos.ru/blog/kak-vybrat-soc) ## Чек-лист для сравнения кандидатов Действующие лицензии ФСТЭК (и ФСБ при работе с КИИ/ПДн) — проверить на сайтах регуляторов SLA с конкретными цифрами: MTTD и MTTR по уровням критичности, а не «оперативно» Мониторинг реально 24/7/365 — спросить про смены и эскалацию ночью Состав команды: L1/L2/L3, инженеры, форензика, реверс-инжиниринг, киберразведка Правила корреляции: количество, источники TI, частота обновлений Коннекторы к вашим системам: EDR/XDR, DLP, AD, сетевое оборудование Отчётность: ежемесячные отчёты по инцидентам и метрикам, личный кабинет Пилотный проект: 2–4 недели тестирования на вашей инфраструктуре 2–3 референсных контакта клиентов из вашей отрасли Возможность масштабирования при росте инфраструктуры Пилот — самый недооценённый пункт: он показывает и реальный уровень сервиса, и то, как провайдер встроится в ваши процессы. Если от тестового периода отказывают — это повод искать другого подрядчика. [```3```](https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc)[```5```](https://soc.credos.ru/blog/kak-vybrat-soc) Для ориентира, что заявляют крупные игроки по времени первичного реагирования: RT Protect — менее 10 минут, Innostage и GSOC — менее 15, UserGate — менее 20. Это не гарантия, а плоскость для переговоров: в вашем SLA цифры должны быть привязаны к уровню критичности инцидентов. [```2```](https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/) Могу составить список вопросов провайдеру или сравнить свою модель и аутсорсинг.
+
+=== ИСТОЧНИКИ ===
+https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/
+https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/
+https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc?ysclid=my7qtq495k736945550
+https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc
+https://soc.credos.ru/blog/kak-vybrat-soc
+https://compliance-control.ru/blog/metodika-oczenki-i-audit-informaczionnoj-bezopasnosti-pokazateli-sistemy-analiza-i-sostoyanie-szi-v-2025-2026/
+https://www.anti-malware.ru/practice/methods/How-to-measure-cybersecurity-levels
+https://blog.infra-tech.ru/chto-takoe-soc/
+https://www.securityvision.ru/blog/soc-chto-eto/
+https://rt-solar.ru/services/jsoc/blog/6646/?ysclid=my7qugym5r31267848

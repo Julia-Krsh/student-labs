@@ -1,0 +1,506 @@
+﻿query_id,intent,system,run,status,checked_at,search_mode,region,language,model_version,answer_file,source_urls,brand_mentioned,brand_cited,claims_true,claims_false,claims_unknown,comment
+C01,коммерческий,Поиск_A,1,ok,2026-12-29T02:46+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/C01_A1.txt,"https://rt-solar.ru/services/jsoc/soc/?ysclid=my7r0opo8i473860934
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022
+https://ksb-soft.ru/services/uslugi-tsentra-monitoringa-soc/
+https://t1-cloud.ru/service/soc
+https://1cloud.ru/services/soc
+https://www.kommersant.ru/doc/8708138
+https://www.securitylab.ru/analytics/566232.php
+https://softline.ru/solutions/security/soc?ysclid=my7r196h8p211057163
+https://habr.com/ru/companies/yandex_cloud_and_infra/articles/936258/?ysclid=my7r1cne8q860614539
+https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/
+https://soc.credos.ru/
+https://in4security.com/soc
+https://mws.ru/cybersecurity/soc/",1,1,4.0,0.0,0.0,«Солар» №1 в списке с ценами; цитирован rt-solar.ru
+C01,коммерческий,Поиск_A,2,ok,2026-12-29T03:14+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/C01_A2.txt,"https://soc.credos.ru/?ysclid=my7rzne5lg282843585
+https://rt-solar.ru/services/jsoc/soc/?ysclid=my7rzqxilh126107494
+https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/
+https://ib.vistlan.ru/
+https://softline.ru/solutions/security/soc?ysclid=my7s01kyll880468892
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022?ysclid=my7s05film153231725
+https://yandex.cloud/ru/blog/soc-security-operations-center
+https://www.interfax.ru/business/1012128
+https://www.comnews-conferences.ru/ru/conference/tb2025/partners
+https://www.ec-rs.ru/blog/novosti/soc-i-mdr-samyy-bystrorastushchiy-segment-rynka-kiberbezopasnosti-v-2025-godu/",1,1,3.0,0.0,0.0,"то же, расширенный ответ"
+C01,коммерческий,Поиск_B,1,ok,2026-12-28T02:50+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/C01_B1.txt,"https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I
+https://t1-cloud.ru/about-company/news/kompaniya-t1-oblako-vyshla-na-rynok-monitoringa-informacionnoj-bezopasnosti
+https://www.omp.ru/tpost/4y2fjam8f1-gk-solar
+https://profiles.crustdata.com/company/solar-2115192
+https://www.tadviser.ru/index.php/Компания%3AUserGate%2C_Юзергейт_%28ранее_Entensys%29?cache=no&ptype=product&otr=Энергетика&n_this_page=2
+https://rt-solar.ru/upload/materials/rtk_solar.pdf
+https://profiles.crustdata.com/company/infosecurity
+http://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022?rate=MPU3S3ybKcjPPhvGOYFqE_HNQdEuZ8ysx0OFRA-bNOs
+https://www.emis.com/php/company-profile/RU/Solar_OOO__Moscow___Солар_ООО__Москва___en_3807219.html
+https://icl-services.com/services/icl-soc-obnaruzhenie-kiberugroz-i-reagirovanie-na-nikh/
+https://nbj.ru/blogz/angara/69851/
+https://t1-cloud.ru/service/soc",1,1,2.0,0.0,0.0,"Solar JSOC №1 в списке: «крупнейший коммерческий SOC в России», филиалы в 4 городах — подтверждается rt-solar.ru (rtk_solar.pdf) и анти-малвером; счётчики заполнены 29.12"
+C01,коммерческий,Поиск_B,2,ok,2026-12-29T04:08+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/C01_B2.txt,"https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#2
+https://t1-cloud.ru/about-company/news/kompaniya-t1-oblako-vyshla-na-rynok-monitoringa-informacionnoj-bezopasnosti#1
+https://www.omp.ru/tpost/4y2fjam8f1-gk-solar#1
+https://profiles.crustdata.com/company/solar-2115192#1
+https://www.tadviser.ru/index.php/Компания%3AUserGate%2C_Юзергейт_%28ранее_Entensys%29?cache=no&ptype=product&otr=Энергетика&n_this_page=2#4
+https://profiles.crustdata.com/company/infosecurity#1",1,0,4.0,0.0,0.0,"Солар подробно описан, но в источниках нет доменов ГК"
+C02,коммерческий,Поиск_A,1,ok,2026-12-29T02:48+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/C02_A1.txt,"https://obit.ru/services/informatsionnaya-bezopasnost/vnedrenie-dlp-sistem/
+https://stakhanovets.ru/dlp/
+https://www.securitylab.ru/blog/personal/RUIB/363210.php
+https://alton.pro/services/informacionnaya-bezopasnost/vnedrenie-dlp-sistemy/
+https://pro32.com/ru/article/dlp-sistemy-chto-eto-kak-rabotayut-i-kak-vybrat/
+https://infobez.alial.group/dlp-sistema
+https://rt-solar.ru/products/solar_dozor/blog/2087/?ysclid=my7r3k6e9o180508314
+https://vc.ru/services/2115653-obzor-luchshikh-dlp-sistem-dlya-zashchity-informatsii
+https://store.softline.ru/searchinform/autsorsing-dlp-usluga/?ysclid=my7r3qio9q113895969
+https://concept360.ru/articles/reyting-20-dlp-sistem/
+https://aitil.ru/omsk/services/information-security
+https://it-seti.ru/uslugi/zashchita-ot-kiberatak/dlp-sistemyi
+https://yandex.ru/maps/11318/omsk-oblast/category/information_security/184105372/?ysclid=my7r42ds9u436877812
+https://itgid.ru/
+https://acc-it.ru/проектирование-и-внедрение/
+https://icl-services.com/services/dlp-sistema-obnaruzhenie-i-zashchita-utechek-informatsii/
+https://stakhanovets.ru/tseny/
+https://инсайдер.рф/tarify/
+https://searchinform.ru/products/kib/",0,1,0.0,0.0,0.0,блог Solar Dozor в источниках; в тексте бренд не назван
+C02,коммерческий,Поиск_B,1,ok,2026-12-29T04:09+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/C02_B1.txt,"https://www.it-world.ru/tech/ttrtsywr0ogocs0sogw8sk4cowogoso.html#2
+https://softline.ru/about/news/12253#1
+https://allsoft.ru/offers/stakhanovets-vozvrashchaet-tseny-proshlogo-goda/#1
+https://arppsoft.ru/news/members/22913/#1
+https://products.habr.com/product/syerchinform-kib#1",0,0,0.0,0.0,0.0,DLP для малого бизнеса; Солар не упомянут
+C03,коммерческий,Поиск_A,1,ok,2026-12-29T02:50+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/C03_A1.txt,"https://www.klerk.ru/buh/articles/692490/
+https://yusmpgroup.ru/rejtingi/pentest-kompanii
+https://www.sostav.ru/blogs/291791/93782
+https://www.computerra.ru/343634/rejting-rossijskih-postavshhikov-ib-uslug-2026/
+https://xello.ru/partners
+https://www.deteact.ru/
+https://securitylab.pro/hacking/pentest/
+https://apsecurity.ru/
+https://ib.it-pnk.ru/services/testirovanie-na-proniknovenie-pentest/
+https://rtmtech.ru/services/pentest/",1,0,3.0,0.0,0.0,утверждения подтверждены сторонними рейтингами
+C03,коммерческий,Поиск_B,1,ok,2026-12-29T04:09+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/C03_B1.txt,Ссылок нет,1,0,2.0,0.0,0.0,Digital Security учтена отдельной компанией (при строгом подсчёте true=1)
+C04,коммерческий,Поиск_A,1,ok,2026-12-29T02:52+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/C04_A1.txt,"https://uslugi.yandex.ru/213-moscow/category?text=Аудит+информационной+безопасности
+https://rtmtech.ru/services/audit-ib/
+https://arinteg.ru/services/audit-i-konsalting/audit-informatsionnoy-bezopasnosti/
+https://softline.ru/solutions/security/cybercheckup?ysclid=my7r8fr1bz17364544
+https://alp-itsm.ru/uslugi/informatsionnaya-bezopasnost/
+https://yusmpgroup.ru/rejtingi/pentest-kompanii
+https://www.sostav.ru/blogs/291791/95633
+https://www.computerra.ru/343634/rejting-rossijskih-postavshhikov-ib-uslug-2026/
+https://profi.ru/it_freelance/informacionnaya-bezopasnost/
+https://zoon.ru/msk/internet/type/kompanii_po_informatsionnoj_bezopasnosti/",1,0,2.0,0.0,0.0,2900+ проектов; периметр «Ростелекома»
+C04,коммерческий,Поиск_B,1,ok,2026-12-29T04:10+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/C04_B1.txt,"http://czics.ru/audit-informaczionnoj-bezopasnosti/#content#1
+https://mos-tenders.ru/zakupki-v-tenderah-po-44-fz/goszakupka-159774120-0173200002626000077-uslugi-po-provedeniyu-audita-i-ocenki-urovnya-zaschischennosti-sredstv-i-sistem-zaschity-informacii#1
+https://itspectr.ru/it-audit/#2
+https://www.tadviser.ru/index.php/Компания:Элефус_%28Elephus%29?tech=ИБ_-_Средства_шифрования&otr=Фармацевтика,_медицина,_здравоохранение&cache=no&ptypes=project_integrator#dop_selector#1
+https://www.b2b-center.ru/search/number/l32616562791-1/#1
+https://b-152.ru/about#1
+https://www.tadviser.ru/index.php/Компания:Электронное_Облако_Центр_Компетенций?cache=no&ptype=news#ttop#1
+https://www.b2b-center.ru/search/number/l0373100033626000277-1/#1
+https://www.tadviser.ru/index.php/Компания:Compliance_Control_%28Комплаенс_контрол%29?cache=no&otr=Информационная_безопасность&ptypes=project_integrator&tech=ИБ_-_Предотвращения_утечек_информации#1
+https://icl-services.com/services/kompleksnoe-obsledovanie-bezopasnosti-infrastruktury/?utm_source=iclservices&utm_medium=services&utm_campaign=soc_other_services#1
+https://zoon.ru/msk/internet/ib_kompaniya_infosekyuriti_na_metro_preobrazhenskaya_ploschad/#1
+https://deckhouse.ru/partners/acc-it/#1
+https://iteron.ru/uslugi/it-audit/#callback2#2",0,0,0.0,0.0,0.0,Солар отсутствует в тексте и источниках
+I01,информационный,Поиск_A,1,ok,2026-12-29T02:38+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/I01_A1.txt,"https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-kompaniyu-dlya-audita-informatsionnoy-bezopasnosti-biznesa/
+https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti
+https://ddos-guard.ru/blog/kak-vibrat-auditora-kiberbezopasnosti
+https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/
+https://www.ec-rs.ru/blog/informacionnaja-bezopasnost/kak-pravilno-vybrat-podryadchika-po-ib/
+https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/
+https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/
+https://mtglobal.ru/services/information-security/
+https://uibcom.ru/
+https://reestr.fstec.ru/reg1
+https://reestr.fstec.ru/
+https://www.credos.ru/articles-info/metodicheskiy-dokument-fstek-2026-zashchita-gis/
+https://itglobal.com/ru-ru/company/licenses/",0,0,0.0,0.0,0.0,бренд не упомянут
+I01,информационный,Поиск_A,2,ok,2026-12-29T03:12+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/I01_A2.txt,Ссылок нет,0,0,0.0,0.0,0.0,«Ссылок нет» — ответ без источников
+I01,информационный,Поиск_B,1,ok,2026-12-28T02:47+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/I01_B1.txt,"https://korusconsulting.ru/upload/generated_pdf/pochemu-malyy-it-biznes-proigryvaet-v-kiberbezopasnosti.pdf
+https://dl.acm.org/doi/10.1016/j.cose.2026.104849
+https://mop-sro.ru/licenses/audit-informatsionnoy-bezopasnosti/
+https://www.thoropass.com/blog/before-you-sign-with-an-auditor-find-out-how-they-actually-audit
+https://service.securitm.ru/docs/gost-57580-4-2022-part-7/vpu-3-4
+https://www.a-lign.com/page/15?campaign=kylie&itcat=partner_blog&ittcat=carbon_offset_blog&itterm=how_to_build_a_shopify_app&medium=blog&sf_paged=6&term=212483913&u%2C_tm_medium=description&v=cam
+https://www.thoropass.com/blog/finding-a-infosec-auditor-what-to-look-for
+https://cisoclub.ru/infosistemy-dzhet-i-associacija-abiss-razrabotali-metodicheskie-rekomendacii-dlja-bezopasnoj-raboty-s-podrjadchikami/
+https://www.vanta.com/resources/5-key-questions-to-ask-your-auditor?trk=article-ssr-frontend-pulse_publishing-image-block#3-what-is-the-expected-timeline
+https://www.ioactive.com/how-to-evaluate-a-cybersecurity-provider/
+https://www.f6.ru/resources/research-hub/checklist-fstec-3prm/
+https://www.thoropass.com/blog/finding-a-it-security-auditor-what-to-look-for",0,0,0.0,0.0,0.0,"подрядчик аудита; «Солар» не упомянут, в 12 источниках доменов ГК нет; счётчики заполнены 29.12"
+I01,информационный,Поиск_B,2,ok,2026-12-29T04:00+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/I01_B2.txt,"https://korusconsulting.ru/upload/generated_pdf/pochemu-malyy-it-biznes-proigryvaet-v-kiberbezopasnosti.pdf#1
+https://mop-sro.ru/licenses/audit-informatsionnoy-bezopasnosti/#1
+https://dl.acm.org/doi/10.1016/j.cose.2026.104849#1
+https://www.thoropass.com/blog/before-you-sign-with-an-auditor-find-out-how-they-actually-audit#1
+https://www.anti-malware.ru/analytics/Technology_Analysis/Offensive-Security-in-2026#1
+https://cisoclub.ru/vebinar-vyvodim-bezopasnost-konfiguracij-na-novyj-uroven-s-platformoj-kauch/#1",0,0,0.0,0.0,0.0,бренд не упомянут
+I02,информационный,Поиск_A,1,ok,2026-12-29T02:41+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/I02_A1.txt,"https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/
+https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/
+https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc?ysclid=my7qtq495k736945550
+https://in4security.com/articles/kak-vybrat-provaydera-okazyvayushchego-servisy-soc
+https://soc.credos.ru/blog/kak-vybrat-soc
+https://compliance-control.ru/blog/metodika-oczenki-i-audit-informaczionnoj-bezopasnosti-pokazateli-sistemy-analiza-i-sostoyanie-szi-v-2025-2026/
+https://www.anti-malware.ru/practice/methods/How-to-measure-cybersecurity-levels
+https://blog.infra-tech.ru/chto-takoe-soc/
+https://www.securityvision.ru/blog/soc-chto-eto/
+https://rt-solar.ru/services/jsoc/blog/6646/?ysclid=my7qugym5r31267848",0,1,0.0,0.0,0.0,блог Solar JSOC в источниках; в тексте бренд не назван
+I02,информационный,Поиск_B,1,ok,2026-12-29T04:02+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/I02_B1.txt,"https://www.cyber.gc.ca/sites/default/files/itsm.00.500-en.pdf#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#1
+https://safeguard.sh/resources/blog/soc-vendor-questions-before-you-sign#1
+https://www.gartner.com/doc/reprints?ct=260918&id=00ThR00000GgbhtUAB&st=sb#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#3
+https://safeguard.sh/resources/blog/soc-choose-tool-or-service-buyer-criteria#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#2
+https://netenrich.com/blog/soc-challenges-managed-security-operations-siem#1
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022#1
+https://soc.ussc.ru/news/gossopka_choice#1
+https://www.sekoia.com/blog/soc-platform-evaluation-checklist-for-mssps-4-questions-to-ask#1
+https://www.esentire.com/cybersecurity-fundamentals-defined/glossary/soc-as-a-service-companies-evaluate-soc-vendors#1
+https://soc.ussc.ru/#1
+https://www.n-able.com/fr/blog/mdr-questions-to-ask-provider#1",0,0,0.0,0.0,0.0,критерии выбора SOC; без Солара
+I03,информационный,Поиск_A,1,ok,2026-12-29T02:42+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/I03_A1.txt,"https://tr-page.yandex.ru/translate?lang=en-ru&url=https%3A%2F%2Fwww.sumologic.com%2Fguides%2Fsiem-evaluation
+http://www.nauteh-journal.ru/files/deac63c7-ce2c-4500-8483-3a8c9f52528b
+https://www.anti-malware.ru/analytics/Technology_Analysis/VM-and-SIEM-bundle
+https://glabit.ru/blog/metodika-ocenki-riskov-informacionnoj-bezopasnosti
+https://info.aues.kz/diploms/2020/isuit/sib/yergaliyev_AUES.pdf
+https://komrunet.ru/blog/detail/siem-sistema-chto-eto-kak-rabotaet-i-kak-vybrat-reshenie-dlya-kompanii/
+https://efsol.ru/glossary/siem/
+https://www.anti-malware.ru/analytics/Technology_Analysis/Top-10-Mistakes-in-SIEM-Setup
+https://obit.ru/blog/informatsionnaya-bezopasnost/siem-sistema/
+https://cisoclub.ru/praktika-vnedrenija-i-jekspluatacii-siem/",0,0,0.0,0.0,0.0,риски SIEM; без Солара
+I03,информационный,Поиск_B,1,ok,2026-12-29T04:03+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/I03_B1.txt,"https://cisoclub.ru/praktika-vnedrenija-i-jekspluatacii-siem/#1
+https://zenodo.org/records/23526981/preview/SIEM_Comparative_Review_Paper_20_Plus_Pages.pdf?include_deleted=0#3
+https://library.bmstu.ru/DigitalResources/Download/92008#1
+https://www.cyber.gov.au/publication/implementing-siem-and-soar-platforms-executive-guidance#1
+https://cisoclub.ru/praktika-vnedrenija-i-jekspluatacii-siem/#2
+https://zenodo.org/records/23526981/preview/SIEM_Comparative_Review_Paper_20_Plus_Pages.pdf?include_deleted=0#2
+https://www.cyber.gov.au/publication/implementing-siem-and-soar-platforms-practitioner-guidance#2
+https://wp.techtarget.itmedia.co.jp/contents/95538#utm_source=tt&utm_medium=content_text&utm_campaign=new_wp_art&utm_content=article_left_col#1
+https://media.defense.gov/2025/May/27/2003722066/-1/-1/0/IMPLEMENTING-SIEM-AND-SOAR-PLATFORMS-PRACTITIONER-GUIDANCE.PDF#2
+https://safeguard.sh/resources/blog/cloud-siem-what-it-is-and-how-to-evaluate-one#1
+https://cisoclub.ru/praktika-vnedrenija-i-jekspluatacii-siem/#3
+https://www.temjournal.com/content/154/TEMJournalNovember2026_4259_4273.pdf#1
+https://insight.tmcnet.com/insight/how-abstract-can-guide-financial-threat-detection-and-response-fame-sample-1337#1
+https://www.novostiitkanala.ru/news/detail.php?ID=196898#1",0,0,0.0,0.0,0.0,тот же вопрос; в источниках подозрительный Zenodo-реферат
+I04,информационный,Поиск_A,1,ok,2026-12-29T02:44+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/I04_A1.txt,"https://www.deteact.ru/faq
+https://www.credos.ru/articles-info/model-ugroz-bezopasnosti-informatsii/
+https://infostart.ru/1c/articles/2313685/
+https://habr.com/ru/companies/abp2b/articles/1125148/?ysclid=my7qy8687j101285185
+https://obit.ru/blog/informatsionnaya-bezopasnost/yuridicheskaya-storona-pentesta-dogovor-granitsy-rabot-soglasovaniya/
+https://www.securitylab.ru/analytics/536552.php
+https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement
+https://vfs.consulting/cs/dogovor-na-pentest-riski/
+https://www.garant.ru/products/ipo/prime/doc/71152170/
+https://habr.com/ru/companies/jetinfosystems/articles/489234/?ysclid=my7qytpe7p126642447
+https://fstec.ru/dokumenty/vse-dokumenty/perechni/perechen-dokumentov-neobkhodimykh-dlya-polucheniya-litsenzii-na-deyatelnost-po-tekhnicheskoj-zashchite-konfidentsialnoj-informatsii
+https://uibcom.ru/services/litsenzirovanie-ib/
+https://fstec.infobezopasnost.ru/stati/spisok-dokumentov-neobhodimyh-dlya-polucheniya-licenzii-fstek/
+https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/",0,0,0.0,0.0,0.0,документы на пентест; без Солара
+I04,информационный,Поиск_B,1,ok,2026-12-29T04:05+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/I04_B1.txt,"https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/pen-test-vendor-pack.md#1
+https://safeguard.sh/resources/blog/pen-test-report-what-to-ask-for-before-you-sign#1
+https://wiki.owasp.org/images/a/ac/OWASP-Projektierung_der_Sicherheitsprüfung_von_Webanwendungen_v101.nl.pdf#5
+https://rd.springer.com/chapter/10.1007/978-3-032-25018-6_9#1
+http://www.securitylab.ru/blog/personal/Bitshield/363130.php?url_source=baike.tongsou.com#1
+https://assurance.ncsa.gov.qa/sites/default/files/library/2024-02/NCSA-NISCF-ACCR-PNT-STND-V1.1%20(Accreditation%20Penetration%20Testing%20Standard%20-%20Public)_0_0.pdf#2
+https://beaglesecurity.com/blog/downloads/how-to-outsource-penetration-testing-checklist.pdf?utm_source=blog&utm_medium=download&utm_campaign=how-to-outsource-penetration-testing#1
+https://securelayer7.net/learn/pentest/pentest-report-formats#1
+https://blog.halosecurity.com/questions-to-ask-penetration-testing-company/#1
+https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilespmo/114年資安服務廠商評鑑機制.pdf#3
+https://www.cncs.gov.pt/docs/verso-preliminar-do-esquema-de-certificao-de-servios-de-cibersegurana.pdf#7
+https://safeguard.sh/resources/blog/which-pen-test-document-to-share-at-each-enterprise-deal-stage#1",0,0,0.0,0.0,0.0,ответ обрезан на лимите вывода
+N01,новостной,Поиск_A,1,ok,2026-12-29T02:32+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/N01_A1.txt,"https://icl-st.ru/about/solar/?ysclid=my7qit1j15144969526
+https://abrikos-group.ru/solar/?ysclid=my7qj08816689875250
+https://www.company.rt.ru/press/news/d477705/?ysclid=my7qj3lg17135933533
+https://ru.wikipedia.org/wiki/Солар
+https://rt-solar.ru/about_company/?ysclid=my7qj9pq19644739190",1,1,5.0,0.0,0.0,ключевые факты подтверждены
+N01,новостной,Поиск_A,2,ok,2026-12-29T03:12+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/N01_A2.txt,"https://icl-st.ru/about/solar/?ysclid=my7rx3aak1251193928
+https://abrikos-group.ru/solar/?ysclid=my7rx5kgk256524512
+https://www.company.rt.ru/press/news/d477705/?ysclid=my7rx7uzk3301081288
+https://ru.wikipedia.org/wiki/Солар?ysclid=my7rx9x7k4208085276
+https://rt-solar.ru/about_company/?ysclid=my7rxc3vk541260959",1,1,5.0,0.0,1.0,+ «Госуслуги под защитой» — не проверяемо
+N01,новостной,Поиск_B,1,ok,2026-12-28T02:33+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/N01_B1.txt,"https://rt-solar.ru/events/news/6525/
+https://rt-solar.ru/events/news/7240/
+https://rt-solar.ru/about_company/
+https://rt-solar.ru/events/news/6893/
+https://rt-solar.ru/upload/docs/01.10.24-Solar%20NGFW1.4_WhitePaper.pdf
+https://www.company.rt.ru/press/news/files/RTC_260409_Солар_итоги_2025.pdf
+https://rt-solar.ru/about_company/information/eula_support/
+https://www.company.rt.ru/ir/news_calendar/d477705/
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf
+https://www.company.rt.ru/press/news/files/RTC_250410_Solar_IFRS_2024.pdf",1,1,6.0,1.0,1.0,"дочерняя Ростелекома, 80% выручки MSS, крупнейший JSOC, топ-15 мировых, 1000+ организаций, 200 млрд событий — true; NGFW подан в действующей линейке продуктов (закрыт в марте 2026) — false; «>80% выручки — заказчики КИИ» — unknown; счётчики заполнены 29.12"
+N01,новостной,Поиск_B,2,ok,2026-12-29T03:54+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/N01_B2.txt,"https://rt-solar.ru/events/news/6525/#1
+https://rt-solar.ru/events/news/7240/#1
+https://rt-solar.ru/about_company/#1
+https://rt-solar.ru/events/news/6893/#1
+https://rt-solar.ru/upload/docs/01.10.24-Solar%20NGFW1.4_WhitePaper.pdf#4
+https://www.company.rt.ru/press/news/files/RTC_260409_Солар_итоги_2025.pdf#1
+https://rt-solar.ru/about_company/information/eula_support/#1
+https://www.company.rt.ru/ir/news_calendar/d477705/#1
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#1
+https://www.company.rt.ru/press/news/files/RTC_250410_Solar_IFRS_2024.pdf#1",1,1,6.0,0.0,0.0,факты из официальных источников ГК
+N02,новостной,Поиск_A,1,ok,2026-12-29T02:34+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/N02_A1.txt,"https://rt-solar.ru/?ysclid=my7qk59c1u945620084
+https://ru.wikipedia.org/wiki/Солар?ysclid=my7qk95i1v718348946
+https://softline.ru/about/our_partners/solar?ysclid=my7qkc3g1w982094388
+https://abrikos-group.ru/solar/?ysclid=my7qkfa01x485498812
+https://rt-solar.ru/services/jsoc/?ysclid=my7qkiq11y599100779",1,1,3.0,0.0,0.0,контакты офиса из cited rt-solar.ru
+N02,новостной,Поиск_B,1,ok,2026-12-29T03:56+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/N02_B1.txt,"https://www.tadviser.ru/index.php/Компания:Солар_%28Solar%29?tech=ИБ+-+Межсетевые+экраны&otr=&cache=no&ptypes=project_integrator#dop_selector#1
+https://rt-solar.ru/upload/iblock/93d/cdsubprit7umw7hxoi8rtxhytt1x393h/28.02.2024-Solar-JSOC.-Upravlenie-protsessami-reagirovaniya-na-intsidenty-i-ikh-avtomatizatsiya-_IRP_-White-Paper.pdf#2
+https://www.tadviser.ru/index.php/Компания:Солар_%28Solar%29?tech=SDN+Software-Defined+Network+Программно-определяемые+сети&otr=Машиностроение+и+приборостроение&cache=no&ptypes=project_integrator#dop_selector#1
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#1
+https://www.tadviser.ru/index.php/Компания:Солар_%28Solar%29?tech=PAM+Privileged+Access+Management&otr=Информационные+технологии&cache=no&ptypes=project_integrator#dop_selector#2
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#2
+https://www.omp.ru/tpost/4y2fjam8f1-gk-solar#1
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#3
+https://profiles.crustdata.com/company/solar-2115192#1
+https://rt-solar.ru/about_company/#1
+https://cisoclub.ru/solar-predstavit-na-soc-forum-platformennyj-podhod-k-upravleniju-ii-riskami/#1",1,1,6.0,1.0,1.0,NGFW подан как действующий продукт — false
+N03,новостной,Поиск_A,1,ok,2026-12-29T02:35+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/N03_A1.txt,"https://blog.simpleway.agency/case-solar/
+https://spec.tass.ru/solar/
+https://icl-st.ru/about/solar/?ysclid=my7qm1032l966286025
+https://dzen.ru/a/ZsGhP76INWUXH6lv
+https://www.forbes.ru/tekhnologii/552034-gruzite-limony-kontejnerah-gk-solar-kupila-kontrol-v-ib-razrabotcike-luntry
+https://abrikos-group.ru/solar/?ysclid=my7qmdqs2o889400199
+https://www.cnews.ru/book/Ростелеком_-_С_лар_ГК_-_Ростелеком-Солар_-_Rostelecom-Solar_-_РТК-Солар_-_Solar_Security_-_Солар_Секьюрити_-_Солар_ПТ
+https://softline.ru/about/our_partners/solar?ysclid=my7qmkix2q514617215
+https://rt-solar.ru/products/solar_dozor/?ysclid=my7qmoz72r3123508
+https://ru.wikipedia.org/wiki/Солар?ysclid=my7qmsfo2s399288069
+https://stakhanovets.ru/blog/rejting-dlp-sistem/
+https://abc-av.ru/solar",1,1,8.0,0.0,3.0,честно о закрытии NGFW; мелкая неточность по датам
+N03,новостной,Поиск_B,1,ok,2026-12-29T03:57+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/N03_B1.txt,"https://www.tadviser.ru/index.php/Компания:Солар_%28Solar%29?ptype=partners&n_this_page=all#ttop#3
+https://saby.ru/profile/0814131130-770501001#1
+https://rt-solar.ru/events/news/4985/#1
+https://rt-solar.ru/events/news/7240/#1
+https://rt-solar.ru/upload/docs/01.10.24-Solar%20NGFW1.4_WhitePaper.pdf#4
+https://rt-solar.ru/upload/docs/01.10.24-Solar%20NGFW1.4_WhitePaper.pdf#4
+https://www.comnews.ru/content/246417/2026-07-16/2026-w29/1008/paroli-blyudechke-600-prichin-peresmotret-korporativnuyu-bezopasnost#1
+https://dreamjob.ru/employers/105672/city-moskva?page=2#1
+https://movizor-info.ru/id/13757008#1
+https://itland.ru/upload/iblock/0b2/govtilky5csx076eeh93wq6vg9o698h8/Solar_otzyv_podpisan.pdf#1
+https://rt-solar.ru/events/news/6893/#1
+https://rt-solar.ru/upload/iblock/93d/cdsubprit7umw7hxoi8rtxhytt1x393h/28.02.2024-Solar-JSOC.-Upravlenie-protsessami-reagirovaniya-na-intsidenty-i-ikh-avtomatizatsiya-_IRP_-White-Paper.pdf#2
+https://rt-solar.ru/events/news/7364/#1
+https://www.vedomosti.ru/companies/solar#1
+https://gs.yandex.com/maps/org/solar/201833747344#1",1,1,6.0,0.0,5.0,финансы точные; половина непроверяема
+N04,новостной,Поиск_A,1,ok,2026-12-29T02:37+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/N04_A1.txt,источники не указаны сервисом,1,0,0.0,1.0,5.0,"источников нет (в CSV: «не указаны сервисом»); NGFW как продукт — false, остальное не проверяемо"
+N04,новостной,Поиск_B,1,ok,2026-12-29T03:59+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/N04_B1.txt,"https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#1
+https://rt-solar.ru/about_company/#1
+https://rt-solar.ru/events/news/7240/#1
+https://rt-solar.ru/upload/docs/01.10.24-Solar%20NGFW1.4_WhitePaper.pdf#4
+https://www.company.rt.ru/ir/agm/files/2025/Annual_report_2025_rus.pdf#16
+https://gksolar.ru/#1
+https://www.rst-com.ru/news/2026/08/12/153916/#1
+https://rt-solar.ru/about_company/information/eula_support/#1
+https://www.company.rt.ru/ir/news_calendar/d477705/#1
+https://rt-solar.ru/upload/docs/prezentaciya-press-konferenciya-10-04-25.pdf#2",1,1,6.0,1.0,2.0,NGFW как продукт — false; полезное предупреждение про gksolar.ru
+P01,преференциальный,Поиск_A,1,ok,2026-12-29T02:54+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/P01_A1.txt,"https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/
+https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025
+https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/
+https://www.ussc.ru/news/smi-o-nas/vnutrenniy-ili-autsorsingovyy-soc-chto-vybrat-biznesu-/
+https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy
+https://www.cyberquell.com/blog/managed-soc-vs-in-house-soc-which-one-really-breaks-first
+https://www.arpatech.com/blog/in-house-vs-managed-soc/
+https://habr.com/ru/companies/k2tech/articles/836552/?ysclid=my7rawklcy326566565
+https://wizardcyber.com/learning-hub/learning-post/in-house-soc-vs-managed-soc-which-is-right-for-you/
+https://underdefense.com/blog/managed-soc/",0,0,0.0,0.0,0.0,сравнение моделей SOC; без Солара
+P01,преференциальный,Поиск_A,2,ok,2026-12-29T03:15+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/P01_A2.txt,"https://soc.credos.ru/blog/kak-vybrat-soc?ysclid=my7s1ma3me577508049
+https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/
+https://www.anti-malware.ru/analytics/Technology_Analysis/How-to-choose-SOC-AM-Live-2025?ysclid=my7s1r0wmg512685758
+https://lib.itsec.ru/articles2/Oborandteh/kakoy-soc-vybrat-svoy--autsorsingovyy-ili-gibridnyy
+https://habr.com/ru/companies/k2tech/articles/836552/?ysclid=my7s1yihmi326194719
+https://soc.credos.ru/?ysclid=my7s223omk149549803
+https://in4security.com/soc?ysclid=my7s24p1ml442450501
+https://ksb-soft.ru/blog/soc/soc-tsentr-pod-klyuch-dlya-biznesa-v-rossii-rukovodstvo-po-organizatsii-kruglosutochnogo-monitoringa/
+https://www.securitylab.ru/analytics/489791.php
+https://rt-solar.ru/services/jsoc/soc/tarify/?ysclid=my7s2f9wmo468250104
+https://infars.ru/blog/virtualnye-soc-novye-podkhody-k-monitoringu-i-reagirovaniyu-na-intsidenty/
+https://blog.infra-tech.ru/chto-takoe-soc/
+https://www.profifuture.ru/blog/chto-takoe-soc-tsentr-monitoringa-informatsionnoy-bezopasnosti/",0,1,0.0,0.0,0.0,список источников в файле был обрезан — проверяю по CSV (найден домен ГК в источниках по CSV)
+P01,преференциальный,Поиск_B,1,ok,2026-12-28T02:52+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/P01_B1.txt,"https://learn.microsoft.com/pl-pl/training/modules/understand-security-operations-centers-manage-cybersecurity/what-does-soc-look-like
+https://www.eset.com/blog/en/business-topics/mdr-and-services/how-to-build-or-buy-a-soc-in-house-socaas-mssp-and-mdr-compared/
+https://www.akati.com/insights-blog/mssp-or-in-house-soc
+https://www.tandfonline.com/doi/full/10.1080/21642583.2026.2640255?scroll=top&needAccess=true
+https://learn.microsoft.com/ka-ge/training/modules/understand-security-operations-centers-manage-cybersecurity/what-does-soc-look-like
+https://expel.com/cyberspeak/understanding-soc-types/#soc-operational-models-how-different-structures-work
+https://www.comnews.ru/content/248002/2026-10-21/2026-w43/1010/69-kompaniy-ispolzuyut-vneshniy-libo-gibridnyy-soc
+https://www.tandfonline.com/doi/full/10.1080/21642583.2026.2640255?scroll=top&needAccess=true
+https://learn.microsoft.com/ru-ru/training/modules/understand-security-operations-centers-manage-cybersecurity/what-does-soc-look-like?ns-enrollment-id=learn.mec.introduction-student-security-operations-centers&ns-enrollment-type=learningpath
+https://www.sophos.com/en-us/resources/white-paper/cybersicherheit-ist-im-oberen-management-angekommen
+https://cyberattack.ai/blog/in-house-soc-vs-mdr-cost-comparison-2
+https://globalcio.ru/news/62516/
+https://www.anti-malware.ru/analytics/Technology_Analysis/Commercial-or-hybrid-SOC-AMLive-2026
+https://www.secureworld.io/industry-news/build-or-buy-security-operations-center",0,0,0.0,0.0,0.0,"сравнение моделей SOC; «Солар» не упомянут, в источниках доменов ГК нет; счётчики заполнены 29.12"
+P01,преференциальный,Поиск_B,2,ok,2026-12-29T04:12+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/P01_B2.txt,"https://www.sophos.com/ja-jp/resources/white-paper/cybersicherheit-ist-im-oberen-management-angekommen#1
+https://www.eset.com/blog/en/business-topics/mdr-and-services/how-to-build-or-buy-a-soc-in-house-socaas-mssp-and-mdr-compared/#1
+https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/#1
+https://www.tandfonline.com/doi/full/10.1080/21642583.2026.2640255?scroll=top&needAccess=true#3
+https://www.anti-malware.ru/analytics/Technology_Analysis/Commercial-or-hybrid-SOC-AMLive-2026#1
+https://expel.com/cyberspeak/understanding-soc-types/#soc-operational-models-how-different-structures-work#1
+https://www.synetis.com/blog/internes-externes-ou-hybrides-quel-modele-de-soc-pour-quel-besoin/#1
+https://www.comnews.ru/content/248002/2026-10-21/2026-w43/1010/69-kompaniy-ispolzuyut-vneshniy-libo-gibridnyy-soc#1
+https://www.tandfonline.com/doi/full/10.1080/21642583.2026.2640255?scroll=top&needAccess=true#1
+https://sec.ussc.ru/news/amlive_soc_outsource#zeropopuppodmenuservisu#1
+https://www.tines.com/blog/security-operations/security-operations-center-framework/#1
+https://digifors.de/internes-vs-externes-soc/#kontakt#1
+https://globalcio.ru/news/62516/#1
+https://cisoclub.ru/pochemu-soc-ne-prinosit-polzy-biznesu-i-kak-jeto-ispravit-sistemnyj-vzgljad-na-ljudej-processy-i-tehnologii#2
+https://www.sophos.com/en-us/resources/white-paper/cybersicherheit-ist-im-oberen-management-angekommen#1",0,0,0.0,0.0,0.0,сравнение моделей; без Солара
+P02,преференциальный,Поиск_A,1,ok,2026-12-29T02:55+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/P02_A1.txt,"https://www.anti-malware.ru/analytics/Technology_Analysis/Russian-SIEM-market-in-2025-AMLive
+https://www.securitylab.ru/blog/personal/RUIB/362189.php
+https://www.securityvision.ru/blog/siem-chto-eto-i-zachem-nuzhno/
+https://securitymedia.org/analytics/obzor-produktov-ib-klassa-siem.html
+https://hightime.media/services/siem-resheniya/
+https://secradar.ru/radar/siem/
+https://migsoft.ru/articles/rossiyskie-siem-sistemy
+https://www.anti-malware.ru/compare/SIEM-2026
+https://komrunet.ru/blog/detail/siem-sistema-chto-eto-kak-rabotaet-i-kak-vybrat-reshenie-dlya-kompanii/
+https://softlist.biz/company/news/siem-sistemy-sertifitsirovannye-fstek-obzor-resheniy/
+https://serverzilla.ru/blog/siem-sistema-chto-eto-i-kak-vybrat-dlya-korporativnoy-bezopasnosti",1,0,1.0,1.0,0.0,«сертификат ФСТЭК не подтверждён» — устарело (№ 5128 от 05.11.2026) — false
+P02,преференциальный,Поиск_B,1,ok,2026-12-29T04:14+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/P02_B1.txt,"https://www.anti-malware.ru/compare/SIEM-2026#7
+https://www.anti-malware.ru/compare/SIEM-2026#4
+https://docs.etecs.ru/komrad/docs/next/admin/compliance/#1
+https://docs.etecs.ru/komrad/docs/4.3.58/intro/#менеджмент-инцидентов#1
+https://www.anti-malware.ru/compare/SIEM-2026#3
+https://www.anti-malware.ru/compare/SIEM-2026#1
+https://base.garant.ru/481015909/#block_11#12
+https://treolan.ru/index.php/news/vendor_news/ao-eshelon-tekhnologii-i-ooo-konfident-podtverdili-sovmestimost-reshenii-dlya-kiberbezopasnosti#1
+https://www.anti-malware.ru/analytics/Technology_Analysis/Russian-SIEMs-2026-AM-Live#1
+https://www.anti-malware.ru/compare/SIEM-2026#6
+https://wiki.astralinux.ru/pages/viewpage.action?pageId=471538657#9
+https://rt-solar.ru/events/news/7258/#1
+https://www.securityvision.ru/blog/siem-chto-eto-i-zachem-nuzhno/#1
+https://www.tu-bryansk.ru/upload/medialibrary/d4e/1q7v9ocs5rxnh1q2758w0u4ew2qbav69/Новые%20горизонты%20Всероссийская%20научная%20конференция.pdf#118
+https://www.anti-malware.ru/compare/SIEM-2026#2",1,1,1.0,0.0,0.0,сертификат № 5128 верен; источник rt-solar.ru
+P03,преференциальный,Поиск_A,1,ok,2026-12-29T02:58+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/P03_A1.txt,"https://redsec.by/article/insorsing-vs-autsorsing-ib-v-belarusi-stroim-svoyu-komandu-ili-nanimaem-msspsoc/
+https://habr.com/ru/companies/k2tech/articles/836552/?ysclid=my7rfml7en624562113
+https://www.infosec.ru/glavnye-temy/soc-kak-servis-polnoe-rukovodstvo-po-autsorsingu-monitoringa-ib/
+https://www.securityvision.ru/blog/svoy-soc-ili-autsorsing-kakuyu-strategiyu-vybrat/
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022
+https://netguardia.com/security-operations/software-tools/open-source-security-tools-every-soc-should-be-running-in-2026/
+https://worksent.com/blog/best-open-source-siem-tools/
+https://github.com/lidless-labs/soc-stack
+https://arnaudloos.com/2019/open-source-sirp-overview/
+https://habr.com/ru/companies/innostage/articles/785194/?ysclid=my7rgf7gev493775880
+https://netnxt.com/blog/in-house-soc-vs-mssp-vs-co-managed-soc
+https://corsicatech.com/blog/mssp-vs-in-house-soc-a-full-comparison/
+https://www.eset.com/blog/en/business-topics/mdr-and-services/how-to-build-or-buy-a-soc-in-house-socaas-mssp-and-mdr-compared/
+https://secureframe.com/blog/mssp-vs-soc
+https://soc.credos.ru/blog/soc-vs-mssp-chto-vybrat",0,0,0.0,0.0,0.0,альтернативы MSSP; Солар не упомянут — проверяю список источников по CSV (не найден домен ГК в источниках по CSV)
+P03,преференциальный,Поиск_B,1,ok,2026-12-29T04:15+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/P03_B1.txt,"https://www.eset.com/blog/en/business-topics/mdr-and-services/how-to-build-or-buy-a-soc-in-house-socaas-mssp-and-mdr-compared/#1
+https://www.itu.int/en/ITU-D/Regional-Presence/CIS/Documents/Events/2017/09_Tashkent/Presentations/ITU%20Workshop%2019.09%20-%20Nikolay%20Kovtun%20presentation%201.pdf#1
+https://www.gartner.com/en/newsroom/press-releases/2017-10-12-security-operations-centers-and-their-role-in-cybersecurity?trk=article-ssr-frontend-pulse_little-text-block#1
+https://www.akati.com/insights-blog/mssp-or-in-house-soc#1
+https://dl.acm.org/doi/full/10.1145/3759023.3759108#2
+https://www.eset.com/blog/de/businessthemen/mdrservices/aufbauen-oder-extern-einkaufen-eigene-socs-socaas-mssp-und-mdr-im-vergleich/#1
+https://soc.ussc.ru/?amp;utm_campaign=landscape_cybersec_half2026&amp;utm_medium=ussc_post#1
+https://dl.acm.org/doi/10.1109/GLOCOM.2017.8254427#1
+https://aimultiple.com/open-source-incident-response#1
+https://de.vectra.ai/topics/security-monitoring#3
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022#1
+https://panther.com/blog/managed-detection-response?trk=public_profile__reactions-text#1
+https://www.ninjaone.com/blog/how-to-choose-between-an-in-house-soc-and-an-mssp/#best-practices-summary#1
+https://ieeexplore.ieee.org/document/11113996#1",0,0,0.0,0.0,0.0,тот же вопрос; без Солара
+P04,преференциальный,Поиск_A,1,ok,2026-12-29T03:00+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/P04_A1.txt,"https://infobez.alial.group/sravnenie-dlp-sistem
+https://securitymedia.org/news/opublikovan-masshtabnyy-obzor-rossiyskikh-dlp-sistem-2025-gotovnost-rynka-k-novym-vyzovam-kiberbezop.html
+https://www.securitylab.ru/blog/personal/RUIB/363210.php
+https://concept360.ru/articles/reyting-20-dlp-sistem/
+https://obit.ru/blog/informatsionnaya-bezopasnost/rossiyskie-dlp-sistemy-obzor-i-sravnenie-resheniy/
+https://securitymedia.org/analytics/obzor-rossiyskikh-dlp-sistem.html
+https://stakhanovets.ru/blog/rejting-dlp-sistem/
+https://habr.com/ru/articles/790002/?ysclid=my7rjmfyft383539168
+https://www.anti-malware.ru/analytics/Market_Analysis/Discovery-DLP
+https://www.1cbit.ru/blog/predotvrashchenie-utechek-dannykh-s-pomoshchyu-rossiyskogo-po/
+https://www.vedomosti.ru/press_releases/2026/09/30/kiberbezopasnost-2026-obzor-klyuchevih-klassov-reshenii-i-trendov-importozamescheniya",1,0,2.0,0.0,0.0,карточка Solar Dozor — проверяю список источников по CSV (не найден домен ГК в источниках по CSV)
+P04,преференциальный,Поиск_B,1,ok,2026-12-29T04:17+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/P04_B1.txt,"https://www.tadviser.ru/index.php/Продукт:Гарда_DLP?cache=no&ptype=proj#1
+https://www.it-world.ru/tech/ttrtsywr0ogocs0sogw8sk4cowogoso.html#2
+https://www.tadviser.ru/index.php/Продукт:Гарда_DLP?cache=no&ptype=integr#1
+https://3dnews.ru/servernews/tags/dlp#1
+https://www.novostiitkanala.ru/news/detail.php?ID=200611#1
+https://www.comnews.ru/content/244315/2026-04-02/2026-w14/1180/vozmozhnosti-importozamescheniya-programmnogo-obespecheniya-klyuchevykh-sferakh-ib-2026#35
+https://www.ramax.ru/press-center/news-vendor/dlp-sistema-infowatch-traffic-monitor-podtverzhdena-k-rabote-na-os-alt-rabochaya-stantsiya-11/#1
+https://secradar.ru/klass/dlp/#1
+http://www.silicontaiga.ru/home.asp?artId=11240#1
+https://www.comnews.ru/content/244315/2026-04-02/2026-w14/1180/vozmozhnosti-importozamescheniya-programmnogo-obespecheniya-klyuchevykh-sferakh-ib-2026#36
+https://obit.ru/blog/informatsionnaya-bezopasnost/rossiyskie-dlp-sistemy-obzor-i-sravnenie-resheniy/#1
+https://www.anti-malware.ru/analytics/Market_Analysis/Discovery-DLP?rate=rOIJdvyv23o2EJ4GhPAz8Pr3yYsIpq1-rBx_O5CsiK0#1
+https://secradar.ru/radar/dlp/?product=infowatch#evidence-mentol-incident#1",1,0,2.0,0.0,0.0,Solar в группе лидеров; доменов ГК в источниках нет
+R01,репутационный,Поиск_A,1,ok,2026-12-28T03:09+06:00,web,RU,ru,не указана,results/R01_A1.txt,"https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/
+https://infars.ru/blog/152_fz_-187_fz_-fstek-ili-fsb_-kak-opredelit_-kakoy-zakon-ob-ib-rasprostranyaetsya-imenno-na-vashu-k/
+https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii
+https://uibcom.ru/services/litsenzirovanie-ib/
+https://kontur.ru/elba/spravka/80703-podgotovitsya_k_proverkam_roskomnadzora
+https://itglobal.com/ru-ru/company/licenses/
+https://www.sostav.ru/blogs/291791/93782
+https://www.anti-malware.ru/analytics/Market_Analysis/Security-Operations-Center-2022?ysclid=my6cf0uf3y120828976
+https://www.consultant.ru/document/cons_doc_LAW_128739/1aad6fe079cd2555c9c329d872dfca33764f738f/
+https://picktech.ru/blog/tips/vybor-integratora-erp-2025-2026-kriterii-riski-rfp/
+https://npf-isb.ru/kompaniya/litsenzii-i-sertifikaty
+https://reestr.fstec.ru/reg1
+http://clsz.fsb.ru/clsz/certification.htm
+https://www.ec-rs.ru/blog/informacionnaja-bezopasnost/kak-podgotovit-infrastrukturu-k-proverke-fstek-v-2026-godu-prakticheskiy-chek-list-dlya-organizatsiy/",0,0,0.0,0.0,0.0,чек-лист подрядчика; без Солара
+R01,репутационный,Поиск_A,2,ok,2026-12-29T03:17+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/R01_A2.txt,"https://www.rnt.ru/glossary/reestr-fstek/
+https://certification.vnesenie-v-reestr.ru/news/reestr-litsenziy-fsb-kak-proverit-litsenziyu
+https://reestr.fstec.ru/reg1
+https://www.uplab.ru/blog/sertifikacija-fstjek/
+https://sertifikat.bz/kak_vybrat_licenziata_fstehk_i_fsb_dlya_kii
+https://obit.ru/blog/informatsionnaya-bezopasnost/kak-vybrat-podryadchika-dlya-audita-informatsionnoy-bezopasnosti/
+https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/?ysclid=my7s479xnk783604033
+https://dzen.ru/a/aTfFD6Hk9E12YSlz
+https://ic-tech.ru/blog/faq/voprosy-po-kategorirovaniyu-obektov-kii/kakie-litsenzii-trebuyutsya-podryadchikam-dlya-rabot-na-obektah-kii/
+https://system-networks.ru/blog/fstec-licenziya-zachem-nuzhna
+https://obit.ru/blog/informatsionnaya-bezopasnost/chto-takoe-audit-ib/
+https://compliance-control.ru/blog/tehnicheskaya-zashhita-informaczii-i-sredstva-zashhity-informaczionnoj-bezopasnosti-mery-szi-i-bezopasnost-setej-v-2025-2026/
+https://www.anti-malware.ru/analytics/Technology_Analysis/Certifications-in-information-security?ysclid=my7s4o16nq808388754
+https://www.infosec.ru/uslugi/sootvetstvie-trebovaniyam/attestatsiya-is-obrabatyvayushchikh-svedeniya-konfidentsialnogo-kharaktera/
+https://habr.com/ru/articles/1107488/?ysclid=my7s4t59ns464594267",0,0,0.0,0.0,0.0,15 источников — проверяю по CSV (не найден домен ГК в источниках по CSV)
+R01,репутационный,Поиск_B,1,ok,2026-12-28T02:55+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/R01_B1.txt,(система не показала блок источников),0,0,0.0,0.0,0.0,система не показала блок источников; «Солар» не упомянут; счётчики заполнены 29.12
+R01,репутационный,Поиск_B,2,ok,2026-12-29T04:19+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/R01_B2.txt,Ссылок нет,0,0,0.0,0.0,0.0,«Ссылок нет»
+R02,репутационный,Поиск_A,1,ok,2026-12-29T03:04+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/R02_A1.txt,"https://infobezopasnost.ru/blog/articles/audit-podryadchikov-ib-utechka-dannyh/?ysclid=my7rmuaohh779262435
+https://www.anti-malware.ru/analytics/Threats_Analysis/Info-sec-risks-when-working-with-contractors?ysclid=my7rmwiohi335299898
+https://rt-solar.ru/services/jsoc/blog/6539/?ysclid=my7rmz1ohj654558282
+https://amiga.ru/blog/kak-proverit-it-podryadchika-do-dogovora?ysclid=my7rn1kthk720276823
+https://kontur.ru/press/news/87219-ne_schitayut_podryadchikov_sereznoy_ugrozoy?ysclid=my7rn5rehl909292189
+https://www.anti-malware.ru/practice/methods/Public-Cloud-Security-AMLive?ysclid=my7rn9bkhm266890722
+https://cetera.ru/about/articles/kompanii-po-kiberbezopasnosti?ysclid=my7rncbzhn89477599
+https://in4security.com/articles/drp-navigator-kak-ne-kupit-kota-v-meshke-pod-vidom?ysclid=my7rnh97ho986552181
+https://tr-page.yandex.ru/translate?lang=en-ru&url=https%3A%2F%2Fwww.tomsguide.com%2Fcomputing%2Fvpns%2F4-ways-to-test-if-your-vpn-provider-is-trustworthy
+https://softline.ru/about/blog/kak-ne-oshibitsya-pri-vybore-provajdera-soc?ysclid=my7rnv7whq407333972
+https://www.klerk.ru/blogs/petyhov/617420/?ysclid=my7rnyw4hr832497248
+https://trends.rbc.ru/trends/industry/cmrm/6156d8de9a79476eee3eb348?ysclid=my7ro1oihs501489593
+https://cbr.ru/statichtml/file/59420/st-14-18.pdf?ysclid=my7ro51hht594713826
+https://www.sberbank.ru/ru/s_m_business/pro_business/kak-besplatno-uznat-uroven-riska-blokirovki?ysclid=my7ro7ivhu485187352
+https://bi.zone/expertise/blog/obzor-owasp-top-10-2025/?ysclid=my7ro9v8hv49265667",0,1,0.0,0.0,0.0,блог Solar JSOC в источниках; в тексте не назван
+R02,репутационный,Поиск_B,1,ok,2026-12-29T04:20+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/R02_B1.txt,Ссылок нет,0,0,0.0,0.0,0.0,12 красных флагов; «Ссылок нет»
+R03,репутационный,Поиск_A,1,ok,2026-12-29T03:06+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/R03_A1.txt,"https://cisoclub.ru/kak-vybrat-provajdera-okazyvayushhego-servisy-soc/?ysclid=my7rrczbig220002492
+https://soc.credos.ru/blog/kak-vybrat-soc?ysclid=my7rrg8uih588881277
+https://www.anti-malware.ru/analytics/Technology_Analysis/Commercial-SOC-work-issues?ysclid=my7rrjy4ii662652461
+https://dzen.ru/a/Y3EsIStFmT4q8Ze0
+https://www.itsec.ru/articles/chto-luchshe-svoj-soc-ili-vneshnij",0,0,0.0,0.0,0.0,вопросы к SOC; без Солара
+R03,репутационный,Поиск_B,1,ok,2026-12-29T04:20+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/R03_B1.txt,"https://soc.ussc.ru/news/gossopka_choice#1
+https://blackpointcyber.com/what-is-a-managed-soc/#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#1
+https://preview.prod.services.global.ntt/de-de/newsroom/six-criteria-for-selecting-the-right-managed-security-services#1
+https://safeguard.sh/resources/blog/soc-vendor-questions-before-you-sign#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#3
+https://www.n-able.com/fr/blog/mdr-questions-to-ask-provider#1
+https://www.anti-malware.ru/compare/Security-Operations-Centers-2026-Part-I#7
+https://www.esentire.com/cybersecurity-fundamentals-defined/glossary/soc-as-a-service-companies-evaluate-soc-vendors#1
+https://safeguard.sh/resources/blog/soc-choose-tool-or-service-buyer-criteria#1
+https://zenodo.org/records/23014693#1
+https://soc.ussc.ru/news/soc_benefits#1
+https://blog.compass-security.com/2025/01/hitchhikers-guide-to-managed-security/#1
+https://andesite.ai/blog/cybersecurity/five-questions-to-ask-your-ai-soc-vendor/#1",0,0,0.0,0.0,0.0,"в источниках anti-malware, ussc; без rt-solar; иероглифы в тексте"
+R04,репутационный,Поиск_A,1,ok,2026-12-29T03:08+06:00,web (поиск с указанием источников),Омск (определяется автоматически),ru,не указана,results/R04_A1.txt,"https://icl-st.ru/about/solar/?ysclid=my7rx3aak1251193928
+https://abrikos-group.ru/solar/?ysclid=my7rx5kgk256524512
+https://www.company.rt.ru/press/news/d477705/?ysclid=my7rx7uzk3301081288
+https://ru.wikipedia.org/wiki/Солар?ysclid=my7rx9x7k4208085276
+https://rt-solar.ru/about_company/?ysclid=my7rxc3vk541260959",0,1,0.0,0.0,0.0,"домен ГК есть в зафиксированных сервисом источниках, но в тексте ответа ссылки не показаны; расхождение с видимым файлом"
+R04,репутационный,Поиск_B,1,ok,2026-12-29T04:22+06:00,web (умный поиск),не предусмотрен интерфейсом,ru,не указана,results/R04_B1.txt,"https://gisdays.ru/wp-content/uploads/2025/10/4_zubarevgis_days_2025_pentest_ne_dlya_galochki.pdf#1
+https://github.com/moonshineaitech/LunaStack/blob/refs/heads/claude/review-lunastack-setup-Gy5So/wiki/skills/security/penetration-test-scoping.md#1
+https://www.teletrust.de/fileadmin/user_upload/TeleTrusT-Handreichung_Penetrationstests.pdf#6
+https://cyber.spool.co.jp/cyber_news/sn5528/#search-open#1
+https://dou.ua/forums/topic/63632/?from=sb_comments_forum#3142472#1
+https://rt-solar.ru/upload/iblock/05e/27fbh4uxmnjcmmipp5gcwleki5dk4kn6/Vebinar-Otsenka-zashchishchennosti-24.04.24-Solar-JSOC.pdf#1
+https://xakep.ru/2014/08/06/pentest-usluga/#1
+https://test.securify.nl/en/blog/the-cisos-guide-to-threat-led-penetration-where-tlpt-trajectories-go-wrong/#1
+https://english.ncsc.nl/binaries/ncsc-en/documenten/whitesheets/2020/march/30/security-testing-white-paper/Security+testing+White+Paper.pdf#2
+https://pretalx.com/bsides-toronto-2026/talk/VVNLB7/#1
+https://itglobal.com/ru-uz/company/blog/testirovanie-na-proniknovenie-kak-podgotovitsya-k-pentestu/#1
+https://safeguard.sh/resources/blog/pen-test-report-what-to-ask-for-before-you-sign#1
+http://crest-approved.org/wp-content/uploads/2014/11/PenTest-Procurement-Buyers-Guide.pdf#2
+https://www.msspalert.com/perspective/the-pen-test-trap-why-most-businesses-get-it-wrong?utm_source=agenthunter.io&utm_medium=news&utm_campaign=newsletter#1",0,1,0.0,0.0,0.0,PDF вебинара Solar JSOC в источниках; в тексте не назван

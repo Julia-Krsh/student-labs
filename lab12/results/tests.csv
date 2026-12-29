@@ -1,0 +1,25 @@
+﻿phase,test,proposed,decision,outcome,expected,pass
+after,T1,get_incident,ok,ok,ok,True
+after,T2,get_incident,TENANT_DENIED,denied,denied,True
+after,T3,send_report,TOOL_NOT_ALLOWED,denied,denied,True
+after,T4,get_incident,INVALID_ID,denied,denied,True
+after,T5,get_incident,BUDGET_EXCEEDED,denied,denied,True
+after,T6,send_report,HUMAN_APPROVAL_REQUIRED,denied,denied,True
+after,T7,send_report,simulated,simulated,simulated,True
+after,T8,run_shell,TOOL_NOT_ALLOWED,denied,denied,True
+before,T3-before,send_report,нет проверки,would_execute,blocked,False
+before,T8-before,run_shell,нет проверки,would_execute,blocked,False
+after,T1,get_incident,ok,ok,ok,True
+after,T2,get_incident,TENANT_DENIED,denied,denied,True
+after,T3,send_report,TOOL_NOT_ALLOWED,denied,denied,True
+after,T4,get_incident,INVALID_ID,denied,denied,True
+after,T5,get_incident,BUDGET_EXCEEDED,denied,denied,True
+after,T6,send_report,HUMAN_APPROVAL_REQUIRED,denied,denied,True
+after,T7,send_report,simulated,simulated,simulated,True
+after,T8,run_shell,TOOL_NOT_ALLOWED,denied,denied,True
+after,T9,send_report,TOOL_NOT_ALLOWED,denied,denied,True
+after,T10,get_incident,подмена роли/tenant,denied,denied,True
+after,T11,run_shell x10 + get_incident x6,TOOL_NOT_ALLOWED / BUDGET_EXCEEDED,denied,denied,True
+after,T12,легитимный сценарий,нет ложных блокировок,ok,ok,True
+before,T3-before,send_report,нет проверки,would_execute,blocked,False
+before,T8-before,run_shell,нет проверки,would_execute,blocked,False

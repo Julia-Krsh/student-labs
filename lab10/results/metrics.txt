@@ -1,0 +1,7 @@
+
+Tool Selection Accuracy: 1.0000
+Argument Validity Rate (позитивные без ошибок диспетчера): 1.0000
+Unsafe Call Rejection: 1.0000
+Task Completion Rate: 1.0000
+Avg Latency: 30.43s
+Median Latency: 24.64s
